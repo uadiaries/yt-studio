@@ -1,5 +1,5 @@
 {
- "palette_i": 54,
+ "palette_i": 55,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -25,7 +25,8 @@
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
    "Ghar ka mental load kya hota hai",
-   "Roz ki 10 minute ki self-care routine"
+   "Roz ki 10 minute ki self-care routine",
+   "AI se apna pehla ebook banane ke simple steps"
   ]
  },
  "log": [
@@ -460,6 +461,15 @@
    "pillar": "selfcare",
    "title": "Roz Ki 10 Minute Ki Self-Care Routine #Shorts",
    "video_id": "RZ3VTdo6DUo"
+  },
+  {
+   "date": "2026-11-29 16:19",
+   "format": "short",
+   "topic": "AI se apna pehla ebook banane ke simple steps",
+   "pillar": "ebook",
+   "title": "AI se apni pehli ebook kaise banayein? #Shorts",
+   "video_id": null
   }
- ]
+ ],
+ "story_n": 1
 }
