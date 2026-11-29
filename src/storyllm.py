@@ -117,12 +117,12 @@ def make_story(topic, cfg, product_key, mode="single"):
     pr = cfg["products"][product_key]
     n_parts = 3 if mode == "series" else 1
     if mode == "series":
-        shape = ("3 PARTS ki series likho (parts list mein 3 objects). Har part 11-14 scenes (40-55 second). Part 1 mein kahani shuru, "
+        shape = ("3 PARTS ki series likho (parts list mein 3 objects). Har part 12-16 scenes (50-75 second). Part 1 mein kahani shuru, "
                  "Part 2 mein problem badhti hai / koi mod, Part 3 mein solution aur sukoon. Har part ke shuru mein max 1 scene ka chhota 'pichhli baar' recap "
                  "(Part 1 ko chhodkar). Part 1 aur 2 ke aakhri (cta) scene ka narration cliffhanger ho: 'aage kya hua? kal part 2/3' jaisa, aur sath mein "
                  "book ka halka zikr. Part 3 ka cta: kahani ka sukoon + book ka soft pitch.")
     else:
-        shape = ("EK akeli kahani likho (parts mein 1 object). 14-17 scenes (55-70 second). Structure: hook (pehle 3 second mein problem/sawal), "
+        shape = ("EK akeli kahani likho (parts mein 1 object). 16-24 scenes (70-120 second, kahani jitni zarurat ho utni lambi, bharti nahi). Structure: hook (pehle 3 second mein problem/sawal), "
                  "problem badhti hai, mod, ek chhota practical insight (jo book ke topic se milta ho), sukoon, aur aakhri cta scene.")
     prompt = (
         f'Topic: {topic["topic"]}\nPillar: {topic["pillar"]}\n'
@@ -143,7 +143,7 @@ def make_story(topic, cfg, product_key, mode="single"):
     for pi, p in enumerate(parts_raw[:n_parts]):
         raw_sc = p.get("scenes") or []
         scenes = []
-        for i, r in enumerate(raw_sc[:20]):
+        for i, r in enumerate(raw_sc[:26]):
             s = _clean_scene(r, chars, mood, False, pr, cfg, product_key)
             if s:
                 scenes.append(s)

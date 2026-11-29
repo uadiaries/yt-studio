@@ -10,10 +10,9 @@ on:
         type: choice
         options: [short, long]
   schedule:
-    # schedule re-registered 2026-11-22 (GitHub paused scheduled runs)
+    # 2 videos/day: 08:00 IST short story, 18:00 IST long video
     - cron: "30 2 * * *"
     - cron: "30 12 * * *"
-    - cron: "30 15 * * *"
 
 permissions:
   contents: write
