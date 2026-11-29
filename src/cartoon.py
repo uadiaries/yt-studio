@@ -599,3 +599,10 @@ def bg(name, mood="day"):
     if mood == "eve":
         out = Image.blend(out, Image.new("RGB", out.size, (255, 150, 90)), 0.1)
     return out
+
+
+def bg_wide(name, mood="day", w=1280, h=720, y0=540):
+    """16:9 backdrop for long videos: a landscape band cut out of the portrait scene (floor line lands ~y=0.78h)."""
+    im = bg(name, mood)
+    bh = int(BW * h / w)
+    return im.crop((0, y0, BW, y0 + bh)).resize((w, h), Image.LANCZOS)

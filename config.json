@@ -10,7 +10,7 @@
   "made_for_kids": false,
   "category_id": "27",
   "language": "hi",
-  "long_chapters": 8,
+  "long_chapters": 6,
   "long_min_seconds": 380,
   "post_first_comment": true,
   "pillar_product": {
@@ -291,5 +291,26 @@
   },
   "channel_blurb": "Mind, Money, Self-care, Parenting aur Creative tips",
   "link_line": "description mein",
-  "story_voice_style": "Ek 25 saal ki friendly Indian didi ki tarah, ek dilchasp kahani sunate hue natural Hindi mein bolo: kahani sunane wala andaaz, halka drama, sawal par awaaz upar, surprise par tez, sukoon wali baat par naram aur dheemi, kabhi halki hansi. Padhne jaisa bilkul nahi, bolne jaisa. Ye line mat bolna, sirf neeche ka text bolo"
+  "story_voice_style": "Ek 25 saal ki friendly Indian didi ki tarah, ek dilchasp kahani sunate hue natural Hindi mein bolo: kahani sunane wala andaaz, halka drama, sawal par awaaz upar, surprise par tez, sukoon wali baat par naram aur dheemi, kabhi halki hansi. Padhne jaisa bilkul nahi, bolne jaisa. Ye line mat bolna, sirf neeche ka text bolo",
+  "story_voices": {
+    "male": [
+      "Charon",
+      "Puck",
+      "Orus"
+    ],
+    "female": [
+      "Leda",
+      "Kore",
+      "Aoede",
+      "Zephyr"
+    ],
+    "edge_male": "hi-IN-MadhurNeural",
+    "edge_female": "hi-IN-SwaraNeural"
+  },
+  "story_styles": {
+    "female": "Ek 25-30 saal ki Indian ladki ki tarah, dost se baatcheet karte hue natural Hindi mein bolo: asli baatcheet jaisa andaaz, emotion ke saath (pareshani mein dheema/chintit, samjhate waqt garm aur confident, khushi mein halka hansi). Padhne jaisa bilkul nahi. Ye line mat bolna, sirf neeche ka text bolo",
+    "male": "Ek 30 saal ke friendly Indian bhaiya ki tarah, baatcheet karte hue natural Hindi mein bolo: asli baatcheet jaisa andaaz, halka mazaak, samjhate waqt sabr aur apnapan. Padhne jaisa bilkul nahi. Ye line mat bolna, sirf neeche ka text bolo",
+    "kid": "Ek chhote bachche ki tarah, masoom aur utsuk awaaz mein natural Hindi bolo, baatcheet jaisa. Ye line mat bolna, sirf neeche ka text bolo",
+    "elder": "Ek buzurg, anubhavi Indian dadi/dada ki tarah, naram aur sehjata se natural Hindi mein baatcheet karte hue bolo. Ye line mat bolna, sirf neeche ka text bolo"
+  }
 }

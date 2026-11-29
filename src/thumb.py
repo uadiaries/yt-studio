@@ -118,7 +118,7 @@ def _arrow(d, x0, y0, x1, y1, col, width=22):
                (pts[-1][0] + L * 0.5 * math.cos(a - 2.3), pts[-1][1] + L * 0.5 * math.sin(a - 2.3))], fill=col)
 
 
-def make(text, palette, pillar, out_path, channel="Uzma Azreen Studio", top="", seed=0):
+def make(text, palette, pillar, out_path, channel="Uzma Azreen Studio", top="", seed=0, layer=None):
     c1, c2 = BG.get(palette, BG["blush"])
     th = Theme(palette)
     im = _gradient(c1, c2).convert("RGBA")
@@ -130,10 +130,14 @@ def make(text, palette, pillar, out_path, channel="Uzma Azreen Studio", top="", 
     im = _spotlight(im.convert("RGB"), 960, 360, 520, mix(c2, (255, 255, 255), 0.55), 0.85).convert("RGBA")
 
     # mascot (surprised "o" mouth), sticker outline, bleeding off the bottom edge
-    variants, (cw, chh) = char.build(560, kinds=("o",))
-    ch = variants[("o", False)]
-    st, pad = _sticker(ch, width=14)
-    im.alpha_composite(st, (W - cw - 10 - pad, 34 - pad))
+    if layer is not None:
+        st, pad = _sticker(layer, width=12)
+        im.alpha_composite(st, (-pad, -pad))
+    else:
+        variants, (cw, chh) = char.build(560, kinds=("o",))
+        ch = variants[("o", False)]
+        st, pad = _sticker(ch, width=14)
+        im.alpha_composite(st, (W - cw - 10 - pad, 34 - pad))
 
     d = ImageDraw.Draw(im)
     for x, y, r in [(700, 70, 30), (1230, 60, 22), (640, 640, 18), (1210, 330, 18)]:
@@ -192,3 +196,33 @@ def make(text, palette, pillar, out_path, channel="Uzma Azreen Studio", top="", 
     d.text((70, 671), channel, font=fs, fill=(255, 255, 255), anchor="lm")
     im.convert("RGB").save(out_path, quality=92)
     return out_path
+
+
+def _char_layer(spec, pose, emo, mouth, s, cx, head_y):
+    """One cartoon character (from the story engine) pasted on a transparent 1280x720 layer."""
+    import cartoon as C
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    g = C.geo(spec.get("kind", "man"))
+    back, front = C.build_body(spec, pose, None)
+    f = s / C.SP
+    size = (int(back.width * f), int(back.height * f))
+    back, front = back.resize(size, Image.LANCZOS), front.resize(size, Image.LANCZOS)
+    face, ox, oy = C.build_face(spec, emo, mouth, False)
+    face = face.resize((int(face.width * f), int(face.height * f)), Image.LANCZOS)
+    left, top = int(cx - 320 * s), int(head_y - g["hc"][1] * s)
+    lay.alpha_composite(back, (left, top)) if left >= 0 and top >= 0 else lay.paste(back, (left, top), back)
+    lay.paste(face, (int(left + ox * s), int(top + oy * s)), face)
+    lay.paste(front, (left, top), front)
+    return lay
+
+
+def make_story(plan, text, palette, pillar, out_path, top="", seed=0):
+    """Thumbnail for the long story videos: two of the cartoon characters (one shocked, one explaining) + big hook text."""
+    ids = list(plan["characters"])
+    a, b = plan["characters"][ids[0]], plan["characters"][ids[1 % len(ids)]]
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    lb = _char_layer(b, "point", "happy", "wide", 0.70, 1165, 322)
+    la = _char_layer(a, "hands_up", "surprised", "o", 0.80, 945, 300)
+    layer.alpha_composite(lb)
+    layer.alpha_composite(la)
+    return make(text, palette, pillar, out_path, top=top, seed=seed, layer=layer)

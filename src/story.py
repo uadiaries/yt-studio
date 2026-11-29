@@ -26,12 +26,15 @@ SHOTS = {
     (2, "wide"): [(200, 0.66, None), (520, 0.66, None)],
     (2, "mid"): [(190, 0.92, 520), (530, 0.92, 520)],
     (2, "close"): [(190, 0.92, 520), (530, 0.92, 520)],
+    (3, "wide"): [(125, 0.56, None), (360, 0.56, None), (595, 0.56, None)],
+    (3, "mid"): [(125, 0.56, None), (360, 0.56, None), (595, 0.56, None)],
+    (3, "close"): [(125, 0.56, None), (360, 0.56, None), (595, 0.56, None)],
 }
 
 
 def _cast(sc):
     ids = [sc["who"]] + [o for o in sc.get("others", []) if o != sc["who"]]
-    return ids[:2]
+    return ids[:3]
 
 
 # ------------------------------------------------------------------ prep: element timings + sound effects
@@ -67,6 +70,10 @@ def prep(sc, tl):
 
 # ------------------------------------------------------------------ renderer
 class StoryRenderer:
+    W, H = W, H
+    GROUND = GROUND
+    SHOTS = SHOTS
+
     def __init__(self, plan, cfg):
         self.plan = plan
         self.sc = plan["scenes"]
@@ -97,7 +104,7 @@ class StoryRenderer:
         for i, s in enumerate(self.sc):
             key = (s.get("bg", "room"), s.get("mood", mood0))
             if key not in self.bgs:
-                im = C.bg(*key)
+                im = self._make_bg(*key)
                 self.bgs[key] = im
                 self.bgs_blur[key] = im.filter(ImageFilter.GaussianBlur(5))
             if s.get("kind", "char") == "char":
@@ -109,10 +116,14 @@ class StoryRenderer:
         if self.cover is not None:
             self.cover = self._fit_cover(self.cover)
 
+    @staticmethod
+    def _make_bg(name, mood):
+        return C.bg(name, mood)
+
     # -------------------------------------------------------------- caches
     def _slot(self, sc, slot):
         n = len(_cast(sc))
-        return SHOTS[(n, sc.get("shot", "wide"))][slot]
+        return self.SHOTS[(n, sc.get("shot", "wide"))][slot]
 
     def _body(self, cid, pose, prop, scale):
         key = (cid, pose, prop or "", round(scale, 3))
@@ -298,7 +309,7 @@ class StoryRenderer:
             prop = sc.get("prop") if speaker else None
             back, front = self._body(cid, pose, prop, s)
             if head_y is None:
-                top = GROUND - g["foot"] * s
+                top = self.GROUND - g["foot"] * s
             else:
                 top = head_y - g["hc"][1] * s
             left = x - 320 * s
@@ -310,7 +321,7 @@ class StoryRenderer:
             sh = Image.new("RGBA", (int(300 * s * 1.1), int(46 * s * 1.1)), (0, 0, 0, 0))
             ImageDraw.Draw(sh).ellipse((0, 0, sh.width - 1, sh.height - 1), fill=(0, 0, 0, 70))
             if head_y is None:
-                f.paste(sh, (int(x - sh.width / 2), int(GROUND - 6 * s)), sh)
+                f.paste(sh, (int(x - sh.width / 2), int(self.GROUND - 6 * s)), sh)
             f.paste(back, (int(left), y), back)
             f.paste(face, (int(left + ox), int(y + oy)), face)
             f.paste(front, (int(left), y), front)
@@ -432,13 +443,13 @@ def _work(i):
     return _R.frame(i / FPS).tobytes()
 
 
-def render_video(plan, cfg, wav, out_mp4, workers=None, max_seconds=None):
+def render_video(plan, cfg, wav, out_mp4, workers=None, max_seconds=None, renderer=None):
     global _R
-    _R = StoryRenderer(plan, cfg)
+    _R = (renderer or StoryRenderer)(plan, cfg)
     total = plan["total"] if max_seconds is None else min(plan["total"], max_seconds)
     n = int(total * FPS)
     workers = workers or max(1, mp.cpu_count())
-    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{_R.W}x{_R.H}",
            "-r", str(FPS), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.2f}", "-movflags", "+faststart", out_mp4]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)

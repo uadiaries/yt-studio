@@ -55,6 +55,20 @@ def story_mode(st):
     return "series" if st.get("story_n", 0) % 3 == 2 else "single"
 
 
+def voice_map(plan):
+    """Each character gets its own voice (male/female, different within a gender). Returns {cid: (gemini_voice, edge_voice, style)}."""
+    V, ST = CFG["story_voices"], CFG["story_styles"]
+    out, used = {}, {"male": 0, "female": 0}
+    for cid, c in plan["characters"].items():
+        kind = c.get("kind", "man")
+        g = "male" if kind in ("man", "elder", "kid") else "female"
+        gem = V[g][used[g] % len(V[g])]
+        used[g] += 1
+        style = ST["kid"] if kind == "kid" else ST["elder"] if kind == "elder" else ST[g]
+        out[cid] = (gem, V["edge_" + g], style)
+    return out
+
+
 def fetch_cover(url, path):
     try:
         import requests
@@ -122,20 +136,15 @@ def run(fmt, mock=False, outdir=None):
     palette = common.PALETTE_ORDER[st.get("palette_i", 0) % len(common.PALETTE_ORDER)]
 
     rest = None
-    if mock and fmt == "short":
+    if mock:
         sys.path.insert(0, os.path.join(ROOT, "tools"))
         import mock_story
         plan = mock_story.make_plan()
         durs, evs = mock_story.fake_audio(plan, audio_dir)
         voice, events = timeline.build(plan, durs, evs)
         plan.update(title="Mock story", tags=["story"], intro="")
-        topic = dict(pillar="money", topic="mock")
-        product_key = product_for("money", st)
-    elif mock:
-        sys.path.insert(0, os.path.join(ROOT, "tools"))
-        import mock_test
-        plan, voice, events = mock_test.make_plan(fmt, palette)
-        plan.update(title="Mock video", thumb_text="PEHLI SALARY", intro="", tags=["money", "salary"], chapters=[])
+        if fmt == "long":
+            plan.update(wide=True, thumb_text="PEHLI SALARY KAHAN GAYI?", thumb_top="TEEN DIN MEIN", chapters=[dict(title="Problem", scene=0), dict(title="Solution", scene=3)])
         topic = dict(pillar="money", topic="mock")
         product_key = product_for("money", st)
     else:
@@ -148,22 +157,28 @@ def run(fmt, mock=False, outdir=None):
             cover = fetch_cover(CFG["products"][product_key].get("image", ""), os.path.join(outdir, "cover.png")) if CFG["products"][product_key].get("image") else None
             plan["cover"] = cover
         else:
+            import storyllm
             topic = pick_topic(st, fmt)
             print(f"[{fmt}] topic: {topic['topic']} ({topic['pillar']}) palette={palette}")
             product_key = product_for(topic["pillar"], st)
-            plan = llm.make_long(topic, CFG, product_key)
-            plan.update(format=fmt, palette=palette, pillar=topic["pillar"])
+            plan = storyllm.make_story_long(topic, dict(CFG), product_key, CFG.get("long_chapters", 6))
+            plan.update(format="story", wide=True, palette=palette, pillar=topic["pillar"], link_line="Link " + CFG.get("link_line", "description mein"))
+            plan["intro"] = "Ye ek kaalpanik (fictional) kahani hai, baatcheet ke zariye ek practical idea samjhane ke liye."
+            img = CFG["products"][product_key].get("image", "")
+            plan["cover"] = fetch_cover(img, os.path.join(outdir, "cover.png")) if img else None
         print(f"  script ready: {len(plan['scenes'])} scenes, title: {plan['title']}")
+        vm = voice_map(plan)
+
         def narrate(engine):
             durs, evs = [], []
             for i, sc in enumerate(plan["scenes"]):
                 p = os.path.join(audio_dir, f"s{i:03d}.mp3")
+                gem, edge, style = vm.get(sc.get("who"), (CFG["gemini_voice"], CFG["voice"], CFG["voice_style"]))
                 if engine == "gemini":
-                    style = CFG.get("story_voice_style", CFG["voice_style"]) if fmt == "short" else CFG["voice_style"]
-                    evs.append(tts.synth_gemini(sc["hi"], CFG["gemini_voice"], CFG["gemini_tts_models"], style, p))
+                    evs.append(tts.synth_gemini(sc["hi"], gem, CFG["gemini_tts_models"], style, p))
                     time.sleep(6)
                 else:
-                    evs.append(tts.synth(sc["hi"], CFG["voice"], CFG.get("voice_rate", "+0%"), p))
+                    evs.append(tts.synth(sc["hi"], edge, CFG.get("voice_rate", "+0%"), p))
                     time.sleep(0.3)
                 sc["audio"] = p
                 durs.append(tts.duration(p))
@@ -171,7 +186,7 @@ def run(fmt, mock=False, outdir=None):
         try:
             durs, evs = narrate(CFG.get("tts_engine", "edge")) if CFG.get("tts_engine") == "gemini" else narrate("edge")
         except Exception as e:  # noqa: BLE001
-            print("Gemini voice failed, using edge-tts for the WHOLE video (same voice throughout):", e)
+            print("Gemini voice failed, using edge-tts voices for the WHOLE video (same voices throughout):", e)
             durs, evs = narrate("edge")
         voice, events = timeline.build(plan, durs, evs)
     product = CFG["products"][product_key]
@@ -182,15 +197,19 @@ def run(fmt, mock=False, outdir=None):
     video = os.path.join(outdir, f"{fmt}.mp4")
     if plan.get("format") == "story":
         import story
-        story.render_video(plan, CFG, wav, video)
+        if plan.get("wide"):
+            import storywide
+            story.render_video(plan, CFG, wav, video, renderer=storywide.WideRenderer)
+        else:
+            story.render_video(plan, CFG, wav, video)
     else:
         render.render_video(plan, CFG, wav, video)
 
     thumb = None
     if fmt == "long":
         import thumb as th
-        thumb = th.make(plan.get("thumb_text") or "DEKHO YE", palette, topic["pillar"], os.path.join(outdir, "thumb.png"),
-                        top=plan.get("thumb_top", ""), seed=len(st.get("log", [])))
+        thumb = th.make_story(plan, plan.get("thumb_text") or "DEKHO YE", palette, topic["pillar"], os.path.join(outdir, "thumb.png"),
+                              top=plan.get("thumb_top", ""), seed=len(st.get("log", [])))
 
     title = plan["title"]
     if fmt == "short" and "#shorts" not in title.lower() and len(title) < 90:
