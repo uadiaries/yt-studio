@@ -1,0 +1,465 @@
+{
+ "palette_i": 54,
+ "used": {
+  "long": [
+   "Roz ki 10 minute ki self-care routine",
+   "Pehli salary aane par sabse pehle kya karein",
+   "Overthinking kyun hoti hai aur kaise rokein",
+   "50/30/20 budget rule simple tareeke se",
+   "Self-care selfish nahi hai, kyun",
+   "Breakup ke baad baar baar sochna kaise band karein",
+   "Emergency fund kyun zaroori hai aur kaise banayein",
+   "Ghar ka mental load kya hota hai",
+   "Subah ki achhi aadat jo mood badal deti hain",
+   "Raat ko dimaag band kyun nahi hota",
+   "Ghar ke kaam ka bojh barabar kaise baantein",
+   "Thake hue hone par khud ko kaise sambhalein",
+   "Log kya kahenge ka darr kaise kam karein",
+   "Mahine ke end tak paise kyun nahi bachte",
+   "Roz ki to-do list se stress kaise kam karein",
+   "Na bolna seekhne ke aasan tareeke",
+   "Purani baatein yaad karke dukhi hona kaise rokein",
+   "Sab kuch akele sambhalne ki aadat kaise chhodein",
+   "Apne aap se baat karne ka sahi tareeka"
+  ],
+  "short": [
+   "Pehli salary aane par sabse pehle kya karein",
+   "Ghar ka mental load kya hota hai",
+   "Roz ki 10 minute ki self-care routine"
+  ]
+ },
+ "log": [
+  {
+   "date": "2026-11-05 06:52",
+   "format": "short",
+   "topic": "Pehli salary aane par sabse pehle kya karein",
+   "pillar": "money",
+   "title": "Pehli Salary Aane Par Yeh Zaroor Karo! #Shorts",
+   "video_id": null
+  },
+  {
+   "date": "2026-11-05 07:08",
+   "format": "short",
+   "topic": "Overthinking kyun hoti hai aur kaise rokein",
+   "pillar": "overthinking",
+   "title": "Overthinking Rokne Ka 5-Minute Formula #Shorts",
+   "video_id": null
+  },
+  {
+   "date": "2026-11-05 08:29",
+   "format": "long",
+   "topic": "Roz ki 10 minute ki self-care routine",
+   "pillar": "selfcare",
+   "title": "Roz Sirf 10 Min Ki Self Care Routine | Din Bhar Energetic Raho",
+   "video_id": null
+  },
+  {
+   "date": "2026-11-05 12:49",
+   "format": "short",
+   "topic": "Ghar ka mental load kya hota hai",
+   "pillar": "mental_load",
+   "title": "Ghar ka Mental Load kam karne ki ek simple tip #Shorts",
+   "video_id": null
+  },
+  {
+   "date": "2026-11-05 13:12",
+   "format": "long",
+   "topic": "Pehli salary aane par sabse pehle kya karein",
+   "pillar": "money",
+   "title": "Pehli Salary? Ye 5 Kaam Karo, Life Set Ho Jayegi!",
+   "video_id": null
+  },
+  {
+   "date": "2026-11-05 14:22",
+   "format": "long",
+   "topic": "Overthinking kyun hoti hai aur kaise rokein",
+   "pillar": "overthinking",
+   "title": "Overthinking Kyun Hoti Hai? 5 Simple Tarike Dimaag Ko Shant Karne Ke",
+   "video_id": null
+  },
+  {
+   "date": "2026-11-05 16:36",
+   "format": "short",
+   "topic": "Roz ki 10 minute ki self-care routine",
+   "pillar": "selfcare",
+   "title": "Roz ka 10 minute wala self-care routine #Shorts",
+   "video_id": null
+  },
+  {
+   "date": "2026-11-05 16:58",
+   "format": "short",
+   "topic": "Ghar ke kaam ka bojh barabar kaise baantein",
+   "pillar": "mental_load",
+   "title": "Ghar ke kaam ka mental load kaise kam karein #Shorts",
+   "video_id": "YmAw2EG_dw4"
+  },
+  {
+   "date": "2026-11-05 17:17",
+   "format": "long",
+   "topic": "50/30/20 budget rule simple tareeke se",
+   "pillar": "money",
+   "title": "Salary aate hi khatam? 50/30/20 budget rule se paise bachao",
+   "video_id": "HUKPr5_QVbY"
+  },
+  {
+   "date": "2026-11-06 03:52",
+   "format": "short",
+   "topic": "Breakup ke baad baar baar sochna kaise band karein",
+   "pillar": "overthinking",
+   "title": "Breakup ke baad baar baar sochna kaise band karein #Shorts",
+   "video_id": "pcOIJPG72BU"
+  },
+  {
+   "date": "2026-11-06 13:57",
+   "format": "long",
+   "topic": "Self-care selfish nahi hai, kyun",
+   "pillar": "selfcare",
+   "title": "Self-Care Selfish Kyun Nahi Hai? Khud Ke Liye Time Nikalna Sikho",
+   "video_id": "3lfJuZsKx3M"
+  },
+  {
+   "date": "2026-11-06 16:49",
+   "format": "short",
+   "topic": "Roz ki to-do list se stress kaise kam karein",
+   "pillar": "mental_load",
+   "title": "Roz Ki To-Do List Se Stress Kam Karne Ka Tareeka #Shorts",
+   "video_id": "Zk7LDyFy7gM"
+  },
+  {
+   "date": "2026-11-07 03:22",
+   "format": "short",
+   "topic": "50/30/20 budget rule simple tareeke se",
+   "pillar": "money",
+   "title": "50-30-20 Rule Se Karo Budgeting Easy #Shorts",
+   "video_id": "bSXL5QYq_Fc"
+  },
+  {
+   "date": "2026-11-07 13:36",
+   "format": "long",
+   "topic": "Breakup ke baad baar baar sochna kaise band karein",
+   "pillar": "overthinking",
+   "title": "Breakup ke baad overthinking kaise rokein? Simple steps",
+   "video_id": "oGiMXXzSSt4"
+  },
+  {
+   "date": "2026-11-07 16:05",
+   "format": "short",
+   "topic": "Self-care selfish nahi hai, kyun",
+   "pillar": "selfcare",
+   "title": "Self-Care Selfish Nahi Hai, Janein Kyun! #Shorts",
+   "video_id": "80owAXK9X3E"
+  },
+  {
+   "date": "2026-11-08 03:27",
+   "format": "short",
+   "topic": "Sab kuch akele sambhalne ki aadat kaise chhodein",
+   "pillar": "mental_load",
+   "title": "Sab Kuch Akele Sambhalna Band Karo! #Shorts",
+   "video_id": "6kHvQuMSmc4"
+  },
+  {
+   "date": "2026-11-08 13:45",
+   "format": "long",
+   "topic": "Emergency fund kyun zaroori hai aur kaise banayein",
+   "pillar": "money",
+   "title": "Mushkil Waqt Mein Paise Ki Tension Khatam! Emergency Fund Guide",
+   "video_id": "UGhbFsUrG9c"
+  },
+  {
+   "date": "2026-11-08 16:03",
+   "format": "short",
+   "topic": "Raat ko dimaag band kyun nahi hota",
+   "pillar": "overthinking",
+   "title": "Raat Ko Dimaag Band Kyun Nahi Hota? #Shorts",
+   "video_id": "kIzyjnA1wgY"
+  },
+  {
+   "date": "2026-11-09 03:23",
+   "format": "short",
+   "topic": "Subah ki achhi aadat jo mood badal deti hain",
+   "pillar": "selfcare",
+   "title": "Subah Ki Ek Aadat Jo Mood Badal De #Shorts",
+   "video_id": "xRBAGRIGq24"
+  },
+  {
+   "date": "2026-11-09 14:07",
+   "format": "long",
+   "topic": "Ghar ka mental load kya hota hai",
+   "pillar": "mental_load",
+   "title": "Ghar Ki Saari Chinta Se Thak Gayi Ho? Samjho Mental Load",
+   "video_id": "VUel52wR6lM"
+  },
+  {
+   "date": "2026-11-09 16:31",
+   "format": "short",
+   "topic": "Emergency fund kyun zaroori hai aur kaise banayein",
+   "pillar": "money",
+   "title": "Emergency Fund Kaise Banayein? Simple Tip! #Shorts",
+   "video_id": "WkJkOncCplU"
+  },
+  {
+   "date": "2026-11-10 03:24",
+   "format": "short",
+   "topic": "Log kya kahenge ka darr kaise kam karein",
+   "pillar": "overthinking",
+   "title": "Log kya kahenge ka darr kaise hatayein #Shorts",
+   "video_id": "umazXRBl31s"
+  },
+  {
+   "date": "2026-11-10 13:55",
+   "format": "long",
+   "topic": "Subah ki achhi aadat jo mood badal deti hain",
+   "pillar": "selfcare",
+   "title": "Subah Ki Ye Ek Aadat Badal Degi Aapka Mood!",
+   "video_id": "_e7JaBj0yuk"
+  },
+  {
+   "date": "2026-11-10 16:24",
+   "format": "short",
+   "topic": "Ghar ka weekly planner kaise banayein",
+   "pillar": "mental_load",
+   "title": "Ghar ka weekly planner kaise banayein #Shorts",
+   "video_id": "06LkUMey6BM"
+  },
+  {
+   "date": "2026-11-11 03:28",
+   "format": "short",
+   "topic": "Mahine ke end tak paise kyun nahi bachte",
+   "pillar": "money",
+   "title": "Month end tak paise kyun nahi bachte? #Shorts",
+   "video_id": "Ha8HqxVYtso"
+  },
+  {
+   "date": "2026-11-11 14:00",
+   "format": "long",
+   "topic": "Raat ko dimaag band kyun nahi hota",
+   "pillar": "overthinking",
+   "title": "Raat ko dimaag band kyun nahi hota? Ye aadat badlo",
+   "video_id": "ytLNAYCBZG0"
+  },
+  {
+   "date": "2026-11-12 03:30",
+   "format": "short",
+   "topic": "Thake hue hone par khud ko kaise sambhalein",
+   "pillar": "selfcare",
+   "title": "Thake Hue Hone Par Khud Ko Kaise Sambhalein | Self Care #Shorts",
+   "video_id": "CilgtEsR-K4"
+  },
+  {
+   "date": "2026-11-12 14:17",
+   "format": "long",
+   "topic": "Ghar ke kaam ka bojh barabar kaise baantein",
+   "pillar": "mental_load",
+   "title": "Akele Ghar Ka Kaam Sambhalte Thak Gayi Ho? Aise Karein Load Divide",
+   "video_id": "N5JqKeba4JI"
+  },
+  {
+   "date": "2026-11-12 16:33",
+   "format": "short",
+   "topic": "Impulse shopping rokne ke 5 tareeke",
+   "pillar": "money",
+   "title": "Impulse Shopping Rokne Ka 24-Hour Rule #Shorts",
+   "video_id": "gPD5aBvQTWQ"
+  },
+  {
+   "date": "2026-11-13 03:32",
+   "format": "short",
+   "topic": "Purani baatein yaad karke dukhi hona kaise rokein",
+   "pillar": "overthinking",
+   "title": "Purani baatein yaad karke dukhi hona kaise rokein? #Shorts",
+   "video_id": "Ooc0jtWoclk"
+  },
+  {
+   "date": "2026-11-13 14:18",
+   "format": "long",
+   "topic": "Thake hue hone par khud ko kaise sambhalein",
+   "pillar": "selfcare",
+   "title": "Thakawat se halat kharab? Khud ko aise sambhalein",
+   "video_id": "OcICUe9Nzu0"
+  },
+  {
+   "date": "2026-11-13 16:24",
+   "format": "short",
+   "topic": "Mehmaan aur tyohaar ke stress ko kaise handle karein",
+   "pillar": "mental_load",
+   "title": "Mehmaan Aur Tyohaar Ka Stress Kaise Kam Karein? #Shorts",
+   "video_id": "1bQaC2KWvV8"
+  },
+  {
+   "date": "2026-11-14 03:25",
+   "format": "short",
+   "topic": "Credit card ko samajhdari se kaise use karein",
+   "pillar": "money",
+   "title": "Credit Card Ka Smart Rule Jo Bill Ka Dar Khatam Kare #Shorts",
+   "video_id": "ig6YwZnyDLU"
+  },
+  {
+   "date": "2026-11-14 13:46",
+   "format": "long",
+   "topic": "Log kya kahenge ka darr kaise kam karein",
+   "pillar": "overthinking",
+   "title": "Log Kya Kahenge? Iss Darr Ko Hamesha Ke Liye Kaise Khatam Karein",
+   "video_id": "FnMlfWtNadU"
+  },
+  {
+   "date": "2026-11-14 16:10",
+   "format": "short",
+   "topic": "Na bolna seekhne ke aasan tareeke",
+   "pillar": "selfcare",
+   "title": "Na bolna kaise seekhein #Shorts",
+   "video_id": "4PWtxCXg_qY"
+  },
+  {
+   "date": "2026-11-15 03:24",
+   "format": "short",
+   "topic": "Working women ke liye time management tips",
+   "pillar": "mental_load",
+   "title": "Working women ke liye time management tip #Shorts",
+   "video_id": "CaacPOEiqls"
+  },
+  {
+   "date": "2026-11-15 13:59",
+   "format": "long",
+   "topic": "Mahine ke end tak paise kyun nahi bachte",
+   "pillar": "money",
+   "title": "Salary Aate Hi Gayab? Mahine Ke End Tak Paise Bachane Ka Secret",
+   "video_id": "RRqRG6wxNqg"
+  },
+  {
+   "date": "2026-11-15 16:11",
+   "format": "short",
+   "topic": "Apne aap se baat karne ka sahi tareeka",
+   "pillar": "overthinking",
+   "title": "Khud se baat karne ka sahi tareeka #Shorts",
+   "video_id": "3ww7YcUoJ9Q"
+  },
+  {
+   "date": "2026-11-16 03:39",
+   "format": "short",
+   "topic": "Apni boundaries kaise banayein",
+   "pillar": "selfcare",
+   "title": "Apni Boundaries Kaise Set Karein? #Shorts",
+   "video_id": "h3ql3f9xXVo"
+  },
+  {
+   "date": "2026-11-16 16:04",
+   "format": "long",
+   "topic": "Roz ki to-do list se stress kaise kam karein",
+   "pillar": "mental_load",
+   "title": "To-Do List Se Stress Badhta Hai? Aise Banayein Sukoon Wali List",
+   "video_id": "yy6JvyVqqHw"
+  },
+  {
+   "date": "2026-11-16 16:55",
+   "format": "short",
+   "topic": "Chhoti SIP se saving ki shuruaat kaise karein",
+   "pillar": "money",
+   "title": "Chhoti SIP Se Bachat Ki Shuruaat Kaise Karein #Shorts",
+   "video_id": "DN5a03BkgBg"
+  },
+  {
+   "date": "2026-11-17 03:23",
+   "format": "short",
+   "topic": "Decision lene mein dar kyun lagta hai",
+   "pillar": "overthinking",
+   "title": "Decision lene mein itna dar kyun lagta hai? #Shorts",
+   "video_id": "MwHgZLFfwzM"
+  },
+  {
+   "date": "2026-11-17 14:19",
+   "format": "long",
+   "topic": "Na bolna seekhne ke aasan tareeke",
+   "pillar": "selfcare",
+   "title": "Bina Guilt Ke 'NA' Kaise Bolein? Easy Tips Har Ladki Ke Liye",
+   "video_id": "Bff4PbW14-c"
+  },
+  {
+   "date": "2026-11-17 16:31",
+   "format": "short",
+   "topic": "Madad maangna kamzori nahi hai",
+   "pillar": "mental_load",
+   "title": "Madad Maangne Ka Sahi Tarika | Mental Load Kam Karo #Shorts",
+   "video_id": "lMj113ofLgk"
+  },
+  {
+   "date": "2026-11-18 03:39",
+   "format": "short",
+   "topic": "Subscriptions aur chhupe kharche kaise pakdein",
+   "pillar": "money",
+   "title": "Chhupe kharche kaise pakdein #Shorts",
+   "video_id": "RXwhzk12va0"
+  },
+  {
+   "date": "2026-11-18 14:10",
+   "format": "long",
+   "topic": "Purani baatein yaad karke dukhi hona kaise rokein",
+   "pillar": "overthinking",
+   "title": "Purani baatein yaad karke dukhi hona kaise rokein?",
+   "video_id": "O49SzCp3MkU"
+  },
+  {
+   "date": "2026-11-18 16:31",
+   "format": "short",
+   "topic": "Mental peace ke liye digital detox",
+   "pillar": "selfcare",
+   "title": "Mental Peace Ke Liye Digital Detox #Shorts",
+   "video_id": "7gOhbT2aT6Q"
+  },
+  {
+   "date": "2026-11-19 03:31",
+   "format": "short",
+   "topic": "Chhoti baaton ka stress kaise handle karein",
+   "pillar": "overthinking",
+   "title": "Chhoti baaton ka stress kaise kam karein #Shorts",
+   "video_id": "xwDRiK4GsK4"
+  },
+  {
+   "date": "2026-11-19 14:22",
+   "format": "long",
+   "topic": "Sab kuch akele sambhalne ki aadat kaise chhodein",
+   "pillar": "mental_load",
+   "title": "Sab Kuch Akele Kyun Sambhalti Ho? Chhodo Ye Aadat",
+   "video_id": "yQ18NLG27LE"
+  },
+  {
+   "date": "2026-11-19 16:38",
+   "format": "short",
+   "topic": "Khud se pyaar karna kaise shuru karein",
+   "pillar": "selfcare",
+   "title": "Khud Se Pyaar Karna Kaise Shuru Karein? Simple Tip #Shorts",
+   "video_id": "XgTxNXE2rZU"
+  },
+  {
+   "date": "2026-11-20 03:24",
+   "format": "short",
+   "topic": "Pehli salary aane par sabse pehle kya karein",
+   "pillar": "money",
+   "title": "Pehli Salary Aate Hi Sabse Pehle Kya Karein? #Shorts",
+   "video_id": "pOc2-zHtOUg"
+  },
+  {
+   "date": "2026-11-20 14:15",
+   "format": "long",
+   "topic": "Apne aap se baat karne ka sahi tareeka",
+   "pillar": "overthinking",
+   "title": "Khud Se Aise Baat Mat Karo! Overthinking Rokne Ka Tareeka",
+   "video_id": "_EiQj4xNA4M"
+  },
+  {
+   "date": "2026-11-20 16:27",
+   "format": "short",
+   "topic": "Ghar ka mental load kya hota hai",
+   "pillar": "mental_load",
+   "title": "Ghar Ka Mental Load Kaise Kam Karein? #Shorts",
+   "video_id": "bAUFy-sSR0Q"
+  },
+  {
+   "date": "2026-11-21 03:27",
+   "format": "short",
+   "topic": "Roz ki 10 minute ki self-care routine",
+   "pillar": "selfcare",
+   "title": "Roz Ki 10 Minute Ki Self-Care Routine #Shorts",
+   "video_id": "RZ3VTdo6DUo"
+  }
+ ]
+}

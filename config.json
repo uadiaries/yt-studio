@@ -1,0 +1,295 @@
+{
+  "channel_name": "Uzma Azreen Studio",
+  "handle": "@uzmaazreen.studio",
+  "store_url": "https://payhip.com/UzmaAzreenDigitalstudio",
+  "instagram": "@uzmaazreen.studio",
+  "voice": "hi-IN-SwaraNeural",
+  "voice_rate": "+0%",
+  "privacy": "public",
+  "synthetic_disclosure": true,
+  "made_for_kids": false,
+  "category_id": "27",
+  "language": "hi",
+  "long_chapters": 8,
+  "long_min_seconds": 380,
+  "post_first_comment": true,
+  "pillar_product": {
+    "money": "first_salary",
+    "overthinking": "why_trap",
+    "selfcare": "self_care",
+    "mental_load": "invisible_work",
+    "ebook": [
+      "ebook_hi",
+      "ebook_en"
+    ],
+    "journaling": "journal",
+    "story": "girl_story",
+    "nostalgia": "nostalgia",
+    "gardening": "veggies",
+    "fitness": "winter_arc",
+    "duas": "duas",
+    "islamic_story": "mirror_story",
+    "moon_story": "moon_story",
+    "screenfree": "screenfree",
+    "kidscrafts": "kidscrafts",
+    "scrapbook": [
+      "scrap_brown",
+      "scrap_black"
+    ]
+  },
+  "products": {
+    "first_salary": {
+      "title": "How to Manage Your First Salary",
+      "price": "₹199",
+      "link": "https://payhip.com/b/iwUuE",
+      "tagline": "84-page money workbook: spending, savings, debt, emergency fund aur monthly money system",
+      "benefits": [
+        "Spending samjho",
+        "Savings banao",
+        "Emergency fund",
+        "Monthly money system"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k2sb8ua91ivg1e6hece1rke1qao1a.png"
+    },
+    "why_trap": {
+      "title": "The Why Trap",
+      "price": "₹99",
+      "link": "https://payhip.com/b/6fTMQ",
+      "tagline": "7-day guide: breakup ke baad overthinking rokne ke liye (easy English PDF)",
+      "benefits": [
+        "7-din ka simple plan",
+        "Overthinking rokne ke tools",
+        "Easy English"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k5u3g8gu1v3dpo7bc41ofo1ib91f.png"
+    },
+    "self_care": {
+      "title": "A Guide to Self-Care: Glow From Within",
+      "price": "₹99",
+      "link": "https://payhip.com/b/UxsAz",
+      "tagline": "Mind, body, habits aur confidence ke liye self-care guide",
+      "benefits": [
+        "Roz ki aasan habits",
+        "Confidence badhao",
+        "Mind aur body ka khayal"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k3canjhi1ucosus1th1176kfr715.png"
+    },
+    "invisible_work": {
+      "title": "The Invisible Work Reset",
+      "price": "₹299",
+      "link": "https://payhip.com/b/fORcn",
+      "tagline": "7-day system: poore ghar ka bojh apne dimaag mein uthana band karo",
+      "benefits": [
+        "7-din ka reset system",
+        "Kaam baantna seekho",
+        "Dimaag ka bojh kam karo"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k228ip17i4q137g4qk1n4imav1a.png"
+    },
+    "ebook_hi": {
+      "title": "AI Se Apna Ebook Banao Aur Becho",
+      "price": "₹49",
+      "link": "https://payhip.com/b/o4GVT",
+      "tagline": "Idea se pehli sale tak ka Hinglish guide: topic chunna, AI prompts, cover aur price (koi income guarantee nahi)",
+      "benefits": [
+        "Sahi topic chunna",
+        "AI prompts ready-to-copy",
+        "Canva cover rules"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k4i40kkk3ug6o712sk8i0i571g.png"
+    },
+    "ebook_en": {
+      "title": "Make & Sell Your Own Ebook With AI",
+      "price": "₹49",
+      "link": "https://payhip.com/b/b9BwR",
+      "tagline": "Beginner guide (English PDF): idea se pehli sale tak, AI prompts ke saath (koi income guarantee nahi)",
+      "benefits": [
+        "Topic validate karo",
+        "AI prompts",
+        "Price ladder"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k4i4odhm1m5cdfpukd147k14c81a.png"
+    },
+    "journal": {
+      "title": "A Little Place to Breathe",
+      "price": "₹49",
+      "link": "https://payhip.com/b/A3cW8",
+      "tagline": "30-page cozy journal: mood check-in, brain dump, gratitude aur self-kindness prompts",
+      "benefits": [
+        "Mood check-in pages",
+        "Brain dump pages",
+        "Self-kindness prompts"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k2f933uekqu17cj1pk9ecv10sj1a.png"
+    },
+    "girl_story": {
+      "title": "The Girl Who Kept Going",
+      "price": "₹199",
+      "link": "https://payhip.com/b/rbXS2",
+      "tagline": "Uzma Azreen ki sachchi kahani: family, sapne, struggle aur kabhi poori tarah haar na maanna (PDF)",
+      "benefits": [
+        "Sachchi kahani",
+        "Himmat ka sabak",
+        "Digital PDF"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k3rtk97p1dt1rrcp9huat1rna1a.png"
+    },
+    "nostalgia": {
+      "title": "Things We Never Thought We'd Miss",
+      "price": "₹99",
+      "link": "https://payhip.com/b/ylUv6",
+      "tagline": "Bachpan ki 50 yaadon ka coloring book (A4 PDF): relax bhi, nostalgia bhi",
+      "benefits": [
+        "50 bachpan ki yaadein",
+        "Simple line-art",
+        "Relax karne ka tareeka"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k40kp30q3ka1qka1gh510vg2ne1a.png"
+    },
+    "veggies": {
+      "title": "How to Grow Your Own Vegetables",
+      "price": "₹99",
+      "link": "https://payhip.com/b/3e1yt",
+      "tagline": "Balcony ya chhoti jagah ke liye beginner gardening guide aur workbook (53 pages)",
+      "benefits": [
+        "Chhoti jagah mein gardening",
+        "Beginner sabziyan",
+        "Kam budget"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k2kg38h81iso1sdh2sa1t02g0j1a.png"
+    },
+    "winter_arc": {
+      "title": "The Winter Arc: 90 Days to Lock In",
+      "price": "₹99",
+      "link": "https://payhip.com/b/LC5nM",
+      "tagline": "201-page workbook: 90 din ka roadmap, Indian khana aur ghar ke workouts (medical advice nahi)",
+      "benefits": [
+        "90-din ka roadmap",
+        "Indian khane ke saath",
+        "Ghar par workout"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k1rq9pbp1rgq1utuqg918p3tsi1a.png"
+    },
+    "duas": {
+      "title": "My Little Duas",
+      "price": "₹99",
+      "link": "https://payhip.com/b/TWmOX",
+      "tagline": "4-7 saal ke bachchon ke liye dua activity book: transliteration, coloring aur dua journal",
+      "benefits": [
+        "Aasan duas",
+        "Coloring aur tracing",
+        "Dua journal"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k2ne736qubgpf61h6j15dt18dj1a.png"
+    },
+    "mirror_story": {
+      "title": "The Mirror That Showed What Allah Loves",
+      "price": "₹199",
+      "link": "https://payhip.com/b/LlgT4",
+      "tagline": "3-7 saal ke bachchon ki Islamic kahani: ikhlaas aur meherbani, activities ke saath",
+      "benefits": [
+        "Pyari Islamic kahani",
+        "Kindness activity",
+        "Samajh ke sawal"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k1ofbqpe16d9144v1d620kuqs1a.png"
+    },
+    "moon_story": {
+      "title": "The Moon Who Lost Her Glow",
+      "price": "₹199",
+      "link": "https://payhip.com/b/KTJfB",
+      "tagline": "3-7 saal ke bachchon ki bedtime kahani: self-worth, confidence aur kindness challenge",
+      "benefits": [
+        "Bedtime kahani",
+        "Confidence ka sabak",
+        "Kindness challenge"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k1labcfmn2p1veh1rqm8mm1e4p1a.png"
+    },
+    "screenfree": {
+      "title": "Screen-Free Adventure",
+      "price": "₹99",
+      "link": "https://payhip.com/b/QamFW",
+      "tagline": "4-8 saal ke bachchon ke liye 50+ screen-free printable activities (treasure hunt, puzzles, detective games)",
+      "benefits": [
+        "50+ activities",
+        "Ghar par khelo",
+        "Bina screen ke"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k1qdu6ad1mol137oinb1n131d431a.png"
+    },
+    "kidscrafts": {
+      "title": "5 Fun Wearable Crafts for Kids",
+      "price": "₹19",
+      "link": "https://payhip.com/b/8Rq4E",
+      "tagline": "Printable craft pack: paper watch, crown, animal headband, sunglasses aur aur bhi",
+      "benefits": [
+        "5 aasan crafts",
+        "Print karo, banao",
+        "Sirf ₹19"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k1tiodl21sf2su31l7vc2mgte1a.png"
+    },
+    "scrap_brown": {
+      "title": "The Brown Scrapbook",
+      "price": "₹49",
+      "link": "https://payhip.com/b/eAo4W",
+      "tagline": "450+ printable vintage cut-outs: scrapbook, memory book aur journal ke liye",
+      "benefits": [
+        "450+ cut-outs",
+        "Vintage look",
+        "Printable PDF"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k1vtufqubnk1h17ekq1un4nh1a.png"
+    },
+    "scrap_black": {
+      "title": "Black Scrap Cutouts",
+      "price": "₹49",
+      "link": "https://payhip.com/b/Mt90y",
+      "tagline": "500+ printable dark vintage scrapbook elements: labels, tags, stamps aur frames",
+      "benefits": [
+        "500+ elements",
+        "Dark vintage look",
+        "Junk journal ke liye"
+      ],
+      "image": "https://pe56d.s3.amazonaws.com/o_1k20557an1e2h1glt3k47p9mip1a.png"
+    }
+  },
+  "tts_engine": "gemini",
+  "gemini_voice": "Leda",
+  "gemini_tts_models": [
+    "gemini-3.1-flash-tts-preview",
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "voice_style": "Ek 25 saal ki friendly Indian didi ki tarah, natural conversational Hindi mein bolo: garm, khush, expressive, jaise dost ko dil se samjha rahi ho. Sawaal par awaaz upar, zaroori baat par zor, halke halke natural pauses, kabhi halki si hansi. Padhne jaisa bilkul nahi, bolne jaisa. Ye line mat bolna, sirf neeche ka text bolo",
+  "pill_text": {
+    "money": "MONEY TIP",
+    "overthinking": "MIND TIP",
+    "selfcare": "SELF-CARE",
+    "mental_load": "HOME TIP",
+    "ebook": "EBOOK TIPS",
+    "journaling": "JOURNALING",
+    "story": "TRUE STORY",
+    "nostalgia": "BACHPAN",
+    "gardening": "GARDENING",
+    "fitness": "FITNESS",
+    "duas": "KIDS DUA",
+    "islamic_story": "KIDS STORY",
+    "moon_story": "KIDS STORY",
+    "screenfree": "PARENTING",
+    "kidscrafts": "KIDS CRAFT",
+    "scrapbook": "SCRAPBOOK"
+  },
+  "disclaimers": {
+    "default": "Ye sirf educational jaankari hai.",
+    "money": "Ye sirf educational jaankari hai, financial advice nahi.",
+    "fitness": "Ye sirf educational jaankari hai, medical advice nahi. Koi bimari ho to doctor se zaroor poochho.",
+    "ebook": "Koi income ya result guaranteed nahi hota, ye aapki mehnat aur topic par depend karta hai.",
+    "overthinking": "Agar pareshani bahut zyada ho to kisi counsellor ya apne bharose ke insaan se zaroor baat karo.",
+    "selfcare": "Agar pareshani bahut zyada ho to kisi counsellor ya apne bharose ke insaan se zaroor baat karo."
+  },
+  "channel_blurb": "Mind, Money, Self-care, Parenting aur Creative tips",
+  "link_line": "description mein",
+  "story_voice_style": "Ek 25 saal ki friendly Indian didi ki tarah, ek dilchasp kahani sunate hue natural Hindi mein bolo: kahani sunane wala andaaz, halka drama, sawal par awaaz upar, surprise par tez, sukoon wali baat par naram aur dheemi, kabhi halki hansi. Padhne jaisa bilkul nahi, bolne jaisa. Ye line mat bolna, sirf neeche ka text bolo"
+}
