@@ -222,7 +222,7 @@ def _make_story_long(topic, cfg, product_key, n_chapters=6):
         f"Ek LAMBI (6-8 minute) animated BAATCHEET-wali YouTube video ka plan banao: 2-3 kirdaar (jaise padosan, saheli, maa, bhai) aapas mein baat karte hain; "
         f"ek ki problem hai, baaki practical solution dete hain jo topic aur book se judta hai. Kaalpanik (fictional) kahani, koi fake testimonial/income claim nahi.\n"
         'JSON: {"title":"...","thumb_text":"...","thumb_top":"...","series":"2-3 words","mood":"day|eve|night|dawn","tags":["10-14 tags"],'
-        '"characters":{...as below...},"hud":[...],"chapters":[{"title":"max 5 words Hinglish","idea":"1 vakya: is chapter mein baatcheet mein kya hota hai"}]}\n'
+        '"characters":{...as below...},"hud":[...],"chapters":[{"title":"max 5 words Hinglish","idea":"1 vakya: is chapter mein kaunsi KAAM KI jaankari/step samjhayi jaati hai"}]}\n'
         "Rules: title Hinglish max 70 chars, CURIOSITY GAP (sawal ya adhoori baat, jaise 'Salary aate hi gayab kyun?'), jhoot nahi. "
         "thumb_text 2-4 words CAPS hook (adhoora sawal / chauka dene wali baat), title repeat mat karo; thumb_top 2-3 words CAPS setup line. "
         f"EXACTLY {n_chapters} chapters: problem dikhti hai -> kaaran -> solution 1 -> solution 2 -> galti/twist -> sukoon. "
@@ -256,8 +256,11 @@ def _make_story_long(topic, cfg, product_key, n_chapters=6):
             f'Pichli baatcheet ki aakhri lines (repeat mat karo): {prev[-4:]}\n\n'
             f'Har chapter ke 8-10 scenes likho (har line 12-22 shabd, bolne mein 6-10 second). Ye baatcheet hai: har scene mein ek kirdaar (who) apni line bolta hai, '
             f'baat ping-pong ki tarah chalti hai, teeno kirdaar (agar 3 hain) kabhi kabhi bolte hain. Chapter ka pehla scene naturally shuru ho (greeting/"chapter" shabd nahi). '
-            f'Concrete example/numbers sirf example ke taur pe; lecture nahi, kirdaaron ki asli baatein jaisi. Har scene mein bg/shot/emo/pose badlo; kind "card" '
-            f'poore chapter mein max 1 (rules/steps ki notebook), "chips" sirf checklist moment mein.\n{rule}'
+            f'INFORMATION ZAROORI: ye video EDUCATIONAL hai. Uzma har problem ko ASAAN Hinglish mein, step-by-step samjhaye: kya hota hai, kyun hota hai, kaise theek karein, '
+            f'exact steps/rules/formula (jaise 50-30-20, envelope method, 3 kadam), numbers ke saath chhota example. Har solution wale chapter mein kam se kam 4-5 scenes mein '
+            f'asli kaam ki jaankari ho (sirf baatein/emotion nahi). Dusre kirdaar sawal puchhein ("matlab kya?", "example do na") taaki Uzma gehraai se samjhaye. '
+            f'Bhasha bilkul saral, jaise ghar ki didi samjha rahi ho; mushkil shabd ho to turant asaan karke batao. Har scene mein bg/shot/emo/pose badlo; kind "card" '
+            f'poore chapter mein max 2 (steps/rules ki notebook, 3-4 points), "chips" checklist moment mein. "icon" KABHI mat do.\n{rule}'
             'Output JSON: {"chapters":[{"title":"...","scenes":[SCENE,...]}]}\n' + SCENE_DOC,
             temperature=0.95, max_tokens=32768)
         for cj, c in zip(grp, obj.get("chapters") or []):

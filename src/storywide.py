@@ -184,8 +184,6 @@ class WideRenderer(StoryRenderer):
         R = sc.get("R", {})
         if kind == "char":
             self._draw_chars(f, sc, t, ta)
-            if sc.get("icon"):
-                self._bubble(f, sc["icon"], R.get("icon", 99), ta, 930, 200)
             if sc.get("chips"):
                 self._chips(f, sc["chips"], R.get("chips", []), ta)
             if sc.get("badge"):
