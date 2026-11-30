@@ -17,7 +17,6 @@ def service():
         token_uri="https://oauth2.googleapis.com/token",
         client_id=os.environ["YT_CLIENT_ID"],
         client_secret=os.environ["YT_CLIENT_SECRET"],
-        scopes=SCOPES,
     )
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
