@@ -11,6 +11,7 @@ import cartoon as C
 import doodles
 from common import Ctx, F, S2, Theme, clamp, ease_back, ease_out, mix
 
+WALK_T = 1.0
 FPS = 24
 W, H = 720, 1280
 VISEMES = ["wide", "small", "o", "e", "wide", "small", "e", "o"]
@@ -101,7 +102,16 @@ class StoryRenderer:
                 cur = s["hud"]
             self.hud.append(cur)
         mood0 = plan.get("mood", "day")
+        # who walks in at the start of each scene: everybody in the first scene, and anyone new or after a change of place
+        self.enter = []
         for i, s in enumerate(self.sc):
+            cast = _cast(s) if s.get("kind", "char") == "char" else []
+            prev = self.sc[i - 1] if i else None
+            prev_cast = _cast(prev) if prev and prev.get("kind", "char") == "char" else []
+            moved = prev is None or prev.get("bg") != s.get("bg")
+            self.enter.append({cid: (+1 if k % 2 == 0 else -1) for k, cid in enumerate(cast) if moved or cid not in prev_cast})
+        for i, s in enumerate(self.sc):
+            s["_i"] = i
             key = (s.get("bg", "room"), s.get("mood", mood0))
             if key not in self.bgs:
                 im = self._make_bg(*key)
@@ -313,7 +323,17 @@ class StoryRenderer:
             else:
                 top = head_y - g["hc"][1] * s
             left = x - 320 * s
-            bob = math.sin(t * 2.0 + slot) * 4 * s + (1 - clamp(pop)) * 40
+            bob = math.sin(t * 2.0 + slot) * 4 * s
+            side = self.enter[sc["_i"]].get(cid) if "_i" in sc else None
+            if side and ta < WALK_T:            # walking in from the edge, with a step-bob
+                u = clamp(ta / WALK_T)
+                x += -side * ((1 - u) ** 2) * self.W * 0.45
+                bob = -abs(math.sin(ta * 9.5)) * 16 * s * (1 - u * 0.5)
+            elif side:
+                pass
+            else:
+                bob += (1 - clamp(pop)) * 40
+            left = x - 320 * s
             emo = sc.get("emo", "neutral") if speaker else sc.get("emo2", "neutral")
             mouth = self._mouth(sc, ta) if speaker else "closed"
             face, ox, oy = self._face(cid, emo, mouth, self._blink(t + slot * 0.7), s)

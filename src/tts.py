@@ -76,3 +76,17 @@ def synth_gemini(text, voice, models, style, out, tries=4):
         print(f"  gemini tts retry {i + 1}: {last}")
         time.sleep(12 * (i + 1))
     raise RuntimeError(f"Gemini TTS failed: {last}")
+
+
+def shift(path, factor):
+    """Change the pitch of a clip without changing its length (factor>1 = higher: child voice; <1 = lower: elder)."""
+    if abs(factor - 1.0) < 0.01:
+        return
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=sample_rate", "-of", "default=nw=1:nk=1", path],
+                       capture_output=True, text=True, check=True)
+    sr = int(r.stdout.strip() or 24000)
+    tmp = path + ".pitch" + os.path.splitext(path)[1]
+    # atempo only accepts 0.5-2.0, which covers our range
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", path, "-af",
+                    f"asetrate={int(sr * factor)},aresample={sr},atempo={1 / factor:.4f}", tmp], check=True)
+    os.replace(tmp, path)

@@ -55,17 +55,22 @@ def story_mode(st):
     return "series" if st.get("story_n", 0) % 3 == 2 else "single"
 
 
+PITCH = {"kid": 1.32, "girl": 1.22, "elder": 0.9}
+
+
 def voice_map(plan):
-    """Each character gets its own voice (male/female, different within a gender). Returns {cid: (gemini_voice, edge_voice, style)}."""
+    """Each character gets its own voice (male/female, different within a gender); kids are pitched up, elders down.
+    Returns {cid: (gemini_voice, edge_voice, style, pitch)}. Uzma always gets the first female voice."""
     V, ST = CFG["story_voices"], CFG["story_styles"]
     out, used = {}, {"male": 0, "female": 0}
-    for cid, c in plan["characters"].items():
-        kind = c.get("kind", "man")
+    ids = sorted(plan["characters"], key=lambda c: c != "uzma")
+    for cid in ids:
+        kind = plan["characters"][cid].get("kind", "man")
         g = "male" if kind in ("man", "elder", "kid") else "female"
         gem = V[g][used[g] % len(V[g])]
         used[g] += 1
-        style = ST["kid"] if kind == "kid" else ST["elder"] if kind == "elder" else ST[g]
-        out[cid] = (gem, V["edge_" + g], style)
+        style = ST["kid"] if kind in ("kid", "girl") else ST["elder"] if kind == "elder" else ST[g]
+        out[cid] = (gem, V["edge_" + g], style, PITCH.get(kind, 1.0))
     return out
 
 
@@ -173,13 +178,14 @@ def run(fmt, mock=False, outdir=None):
             durs, evs = [], []
             for i, sc in enumerate(plan["scenes"]):
                 p = os.path.join(audio_dir, f"s{i:03d}.mp3")
-                gem, edge, style = vm.get(sc.get("who"), (CFG["gemini_voice"], CFG["voice"], CFG["voice_style"]))
+                gem, edge, style, pitch = vm.get(sc.get("who"), (CFG["gemini_voice"], CFG["voice"], CFG["voice_style"], 1.0))
                 if engine == "gemini":
                     evs.append(tts.synth_gemini(sc["hi"], gem, CFG["gemini_tts_models"], style, p))
                     time.sleep(6)
                 else:
                     evs.append(tts.synth(sc["hi"], edge, CFG.get("voice_rate", "+0%"), p))
                     time.sleep(0.3)
+                tts.shift(p, pitch)
                 sc["audio"] = p
                 durs.append(tts.duration(p))
             return durs, evs

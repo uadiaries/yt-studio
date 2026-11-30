@@ -18,6 +18,7 @@ Output JSON (sirf JSON):
 {{
  "series": "2-3 words ka naam jaise 'Zoya ki Salary'",
  "title": "YouTube title Hinglish, max 60 characters, curiosity hook (sawal ya adhoori baat), jhoot nahi",
+ "cover_hook": "3-7 words ROMAN Hinglish, scroll rokne wala adhoora sawal/chauka dene wali baat (jaise 'Salary aate hi kahan jaati hai?'), jhoot ya fake claim nahi",
  "tags": ["3-5 tags"],
  "mood": "{'|'.join(MOODS)}",
  "characters": {{"zoya": {{"kind": "{'|'.join(KINDS)}", "skin": "light|wheat|tan|brown|dark", "top": "colour", "bottom": "colour", "hair": "black|brown|dark|grey|auburn|blonde", "accent": "colour"}}}},
@@ -25,7 +26,8 @@ Output JSON (sirf JSON):
  "parts": [{{"scenes": [SCENE, ...]}}]
 }}
 - BAATCHEET FORMAT: kahani ek natural conversation hai 2-3 kirdaaron ke beech (jaise padosan, saheli, maa, bhai, bahu-saas). Ek kirdaar ki problem/uljhan hai, doosra (ya teesra) uska practical solution/samajh deta hai (jo book ke topic se judta ho), baaki reaction dete hain. Kirdaaron mein se ek hi akela na bole: 'who' har scene mein badalta rahe, aur baat-cheet ping-pong ki tarah chale. Naam ek baar line mein aa jaye ('Zoya, suno...'). Dusre kirdaar 'others' mein dikhte hain (emo2 se reaction).
-- characters: 2-3 kirdaar (kam se kam 2), ids chhote lowercase naam. Main kirdaar ka naam kahani mein use ho. Colours: red maroon pink orange yellow green olive teal blue navy purple lavender brown beige grey black white cream checks sky.
+- UZMA RULE: har kahani mein ek kirdaar HAMESHA id 'uzma' hoga: samajhdaar, kind-dil didi/saheli/padosan jo problem ka practical solution deti hai (uska look main khud fix karunga). Baaki kirdaaron ke naam har kahani mein naye aur ALAG-ALAG hon (jaise Zoya, Raza, Amma, Rehan, Sana, Dadi, Aarav), 'uzma' naam kisi aur ko mat dena. Problem asli zindagi ki ho (kiraya, salary, ghar ka kharcha, bachchon ki fees, rishte, office), aur kirdaar ki umar/kind kahani se mele (bachchi ho to kind 'girl', buzurg ho to 'elder').
+- characters: 2-3 kirdaar (kam se kam 2, 'uzma' inmein se ek), ids chhote lowercase naam. Main kirdaar ka naam kahani mein use ho. Colours: red maroon pink orange yellow green olive teal blue navy purple lavender brown beige grey black white cream checks sky.
   "hijab" kind = hijab wali ladki/aurat (abaya), "woman" = baal khule/bun wali, "kid"/"girl" = bachche, "elder" = buzurg.
 - hud: 0-3 chhote counters jo kahani ke saath badalte hain (jaise Salary, Bacha, Din). Sirf tab do jab kahani mein numbers ho, warna [].
 SCENE:
@@ -41,6 +43,15 @@ SCENE:
 - kind "cta": SIRF aakhri scene. Isme product ka halka zikr.
 - Doodle names (sirf inhi mein se): {", ".join(doodles.NAMES)}.
 """
+
+
+def _roman(txt, n):
+    """On-screen text must be Roman letters; Devanagari is only ever spoken, never shown."""
+    t = _s(txt, n)
+    return "" if any("\u0900" <= ch <= "\u097f" for ch in t) else t
+
+
+UZMA = dict(kind="hijab", skin="wheat", top="black", bottom="navy", hair="black", accent="maroon")
 
 
 def _pick(v, allowed, default):
@@ -59,16 +70,19 @@ def _clean_chars(raw):
                         hair=_pick(c.get("hair"), C.HAIR, "black"), accent=_pick(c.get("accent"), C.COLORS, "teal"))
         if len(out) == 3:
             break
-    if not out:
-        out["didi"] = dict(kind="hijab", skin="light", top="black", bottom="navy", hair="black", accent="maroon")
+    if "uzma" not in out:
+        raise RuntimeError("the story must have the character 'uzma' (the one who solves the problem)")
+    out["uzma"] = dict(UZMA)                      # always the same look: she is the channel's face
+    if len(out) < 2:
+        raise RuntimeError("need at least 2 characters")
     return out
 
 
 def _hud(raw):
     out = []
     for h in (raw or [])[:3]:
-        if isinstance(h, dict) and h.get("l"):
-            out.append(dict(l=_s(h.get("l"), 12), v=_s(h.get("v", "-"), 12)))
+        if isinstance(h, dict) and h.get("l") and _roman(h.get("l"), 12):
+            out.append(dict(l=_roman(h.get("l"), 12), v=_roman(h.get("v", "-"), 12) or "-"))
     return out
 
 
@@ -93,17 +107,17 @@ def _clean_scene(raw, chars, default_mood, last, prod, cfg, product_key):
               emo2=_pick(raw.get("emo2"), EMOS, "neutral"), pose=_pick(raw.get("pose"), POSES, "down"))
     prop = _pick(raw.get("prop"), PROPS, "none")
     sc["prop"] = None if prop == "none" else prop
-    if raw.get("badge"):
-        sc["badge"] = _s(raw["badge"], 22)
+    if raw.get("badge") and _roman(raw["badge"], 22):
+        sc["badge"] = _roman(raw["badge"], 22)
     if isinstance(raw.get("chips"), list):
-        sc["chips"] = [_s(c, 22) for c in raw["chips"][:3] if c]
+        sc["chips"] = [c for c in (_roman(c, 22) for c in raw["chips"][:3] if c) if c]
     if raw.get("icon") in doodles.NAMES:
         sc["icon"] = raw["icon"]
     if kind == "card":
         cd = raw.get("card") or {}
-        lines = [_s(x, 26) for x in (cd.get("lines") or [])[:3] if x]
+        lines = [x for x in (_roman(x, 26) for x in (cd.get("lines") or [])[:3] if x) if x]
         if lines:
-            sc["card"] = dict(title=_s(cd.get("title"), 16) or "Rules", lines=lines)
+            sc["card"] = dict(title=_roman(cd.get("title"), 16) or "Rules", lines=lines)
         else:
             sc["kind"] = "char"
     if raw.get("hud"):
@@ -113,7 +127,18 @@ def _clean_scene(raw, chars, default_mood, last, prod, cfg, product_key):
     return sc
 
 
-def make_story(topic, cfg, product_key, mode="single"):
+def make_story(topic, cfg, product_key, mode="single", tries=3):
+    last = None
+    for i in range(tries):
+        try:
+            return _make_story(topic, cfg, product_key, mode)
+        except Exception as exc:  # noqa: BLE001
+            last = exc
+            print(f"[story] attempt {i + 1}/{tries} failed: {exc!r}")
+    raise RuntimeError(f"story script failed after {tries} tries: {last!r}")
+
+
+def _make_story(topic, cfg, product_key, mode="single"):
     """Returns a list of plans: 1 for a single story, 3 for a series (published on consecutive days)."""
     pr = cfg["products"][product_key]
     n_parts = 3 if mode == "series" else 1
@@ -163,7 +188,7 @@ def make_story(topic, cfg, product_key, mode="single"):
         title = _s(obj.get("title"), 90) or _s(topic["topic"], 90)
         if n_parts > 1:
             title = f"{title} (Part {pi + 1})"[:100]
-        plans.append(dict(title=title, tags=_tags(obj.get("tags")), series=series, part=(pi + 1) if n_parts > 1 else None,
+        plans.append(dict(title=title, cover_hook=_roman(obj.get("cover_hook"), 60) or title, tags=_tags(obj.get("tags")), series=series, part=(pi + 1) if n_parts > 1 else None,
                           total_parts=n_parts, mood=mood, characters=chars, hud=hud, scenes=scenes, intro=""))
     if not plans:
         raise RuntimeError("no story parts")
@@ -175,7 +200,18 @@ SCENE_DOC = "SCENE:" + SPEC.split("SCENE:", 1)[1]
 _CHAR_DOC = SPEC.split("SCENE:", 1)[0].split("- BAATCHEET FORMAT")[1] if "- BAATCHEET FORMAT" in SPEC else ""
 
 
-def make_story_long(topic, cfg, product_key, n_chapters=6):
+def make_story_long(topic, cfg, product_key, n_chapters=6, tries=3):
+    last = None
+    for i in range(tries):
+        try:
+            return _make_story_long(topic, cfg, product_key, n_chapters)
+        except Exception as exc:  # noqa: BLE001
+            last = exc
+            print(f"[story] long attempt {i + 1}/{tries} failed: {exc!r}")
+    raise RuntimeError(f"long story failed after {tries} tries: {last!r}")
+
+
+def _make_story_long(topic, cfg, product_key, n_chapters=6):
     """One long video (16:9): a multi-chapter conversation between 2-3 characters. Returns a plan dict."""
     import time
     pr = cfg["products"][product_key]
@@ -190,13 +226,12 @@ def make_story_long(topic, cfg, product_key, n_chapters=6):
         "Rules: title Hinglish max 70 chars, CURIOSITY GAP (sawal ya adhoori baat, jaise 'Salary aate hi gayab kyun?'), jhoot nahi. "
         "thumb_text 2-4 words CAPS hook (adhoora sawal / chauka dene wali baat), title repeat mat karo; thumb_top 2-3 words CAPS setup line. "
         f"EXACTLY {n_chapters} chapters: problem dikhti hai -> kaaran -> solution 1 -> solution 2 -> galti/twist -> sukoon. "
+        "characters mein id 'uzma' ZAROOR hoga: wahi samajhdaar, kind-dil didi/saheli/padosan jo problem ka practical solution deti hai (uska look main fix karunga, bas {\"kind\":\"hijab\"} likh do). Baaki kirdaaron ke naam har kahani mein naye aur alag-alag hon (Zoya, Raza, Amma, Rehan, Sana, Dadi...), bachchi ho to kind 'girl', buzurg ho to 'elder'. Problem asli zindagi ki ho (kiraya, salary, ghar ka kharcha, fees, rishte, office). "
         "characters aise: {\"zoya\": {\"kind\": \"" + "|".join(KINDS) + "\", \"skin\": \"light|wheat|tan|brown|dark\", \"top\": \"colour\", \"bottom\": \"colour\", "
         "\"hair\": \"black|brown|dark|grey|auburn|blonde\", \"accent\": \"colour\"}} (2-3 kirdaar, alag kind/colours, ids chhote lowercase). "
         "Colours: red maroon pink orange yellow green olive teal blue navy purple lavender brown beige grey black white cream checks sky. "
         "hud: 0-3 counters [{\"l\":\"SALARY\",\"v\":\"₹25,000\"}] sirf agar kahani mein numbers hon, warna [].", temperature=0.9, max_tokens=8192)
     chars = _clean_chars(outline.get("characters"))
-    if len(chars) < 2:
-        raise RuntimeError("need at least 2 characters")
     ids = list(chars)
     mood = _pick(outline.get("mood"), MOODS, "day")
     hud = _hud(outline.get("hud"))
@@ -246,5 +281,5 @@ def make_story_long(topic, cfg, product_key, n_chapters=6):
     if len(scenes) < 30:
         raise RuntimeError(f"long story too short ({len(scenes)} scenes)")
     return dict(title=title, tags=_tags(outline.get("tags")), series=series, part=None, total_parts=1, mood=mood, characters=chars, hud=hud,
-                scenes=scenes, chapters=marks, intro="", thumb_text=_s(outline.get("thumb_text"), 40).upper() or "DEKHO YE",
-                thumb_top=_s(outline.get("thumb_top"), 28).upper())
+                scenes=scenes, chapters=marks, intro="", thumb_text=_roman(outline.get("thumb_text"), 40).upper() or "DEKHO YE",
+                thumb_top=_roman(outline.get("thumb_top"), 28).upper(), cover_hook=_roman(outline.get("thumb_text"), 40) or title)
