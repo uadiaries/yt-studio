@@ -1,5 +1,5 @@
 {
- "palette_i": 55,
+ "palette_i": 56,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -26,7 +26,8 @@
    "Pehli salary aane par sabse pehle kya karein",
    "Ghar ka mental load kya hota hai",
    "Roz ki 10 minute ki self-care routine",
-   "AI se apna pehla ebook banane ke simple steps"
+   "AI se apna pehla ebook banane ke simple steps",
+   "50/30/20 budget rule simple tareeke se"
   ]
  },
  "log": [
@@ -469,7 +470,15 @@
    "pillar": "ebook",
    "title": "AI se apni pehli ebook kaise banayein? #Shorts",
    "video_id": null
+  },
+  {
+   "date": "2026-11-30 03:42",
+   "format": "short",
+   "topic": "50/30/20 budget rule simple tareeke se",
+   "pillar": "money",
+   "title": "Pehli Salary Khatam? Try Karo 50/30/20 Rule! #Shorts",
+   "video_id": null
   }
  ],
- "story_n": 1
+ "story_n": 2
 }
