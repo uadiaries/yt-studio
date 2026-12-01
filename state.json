@@ -1,5 +1,5 @@
 {
- "palette_i": 62,
+ "palette_i": 63,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -22,7 +22,8 @@
    "Sab kuch akele sambhalne ki aadat kaise chhodein",
    "Apne aap se baat karne ka sahi tareeka",
    "Ghar ka weekly planner kaise banayein",
-   "Apni boundaries kaise banayein"
+   "Apni boundaries kaise banayein",
+   "AI se apna pehla ebook banane ke simple steps"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -37,14 +38,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-05 08:29",
-   "format": "long",
-   "topic": "Roz ki 10 minute ki self-care routine",
-   "pillar": "selfcare",
-   "title": "Roz Sirf 10 Min Ki Self Care Routine | Din Bhar Energetic Raho",
-   "video_id": null
-  },
   {
    "date": "2026-11-05 12:49",
    "format": "short",
@@ -516,6 +509,14 @@
    "pillar": "money",
    "title": "Emergency Fund Kaise Banayein | Simple Salary Tips #Shorts",
    "video_id": "uqsNYJZLZTQ"
+  },
+  {
+   "date": "2026-12-01 14:32",
+   "format": "long",
+   "topic": "AI se apna pehla ebook banane ke simple steps",
+   "pillar": "ebook",
+   "title": "Apna Pehla Ebook Kaise Banayein? Bina Writing Skill Ke...",
+   "video_id": "NmLn--gxxe8"
   }
  ],
  "story_n": 4,
