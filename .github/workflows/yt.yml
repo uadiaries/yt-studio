@@ -11,8 +11,8 @@ on:
         options: [short, long]
   schedule:
     # 2 videos/day: 08:00 IST short story, 18:00 IST long video
-    - cron: "30 2 * * *"
-    - cron: "30 12 * * *"
+    - cron: "13 2 * * *"
+    - cron: "13 12 * * *"
 
 permissions:
   contents: write
@@ -39,7 +39,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "f=${{ github.event.inputs.format }}" >> $GITHUB_OUTPUT
-          elif [ "${{ github.event.schedule }}" = "30 12 * * *" ]; then
+          elif [ "${{ github.event.schedule }}" = "13 12 * * *" ]; then
             echo "f=long" >> $GITHUB_OUTPUT
           else
             echo "f=short" >> $GITHUB_OUTPUT
