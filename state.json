@@ -1,5 +1,5 @@
 {
- "palette_i": 61,
+ "palette_i": 62,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -32,18 +32,11 @@
    "50/30/20 budget rule simple tareeke se",
    "Overthinking kyun hoti hai aur kaise rokein",
    "Overthinking kyun hoti hai aur kaise rokein",
-   "Overthinking kyun hoti hai aur kaise rokein"
+   "Overthinking kyun hoti hai aur kaise rokein",
+   "Emergency fund kyun zaroori hai aur kaise banayein"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-05 07:08",
-   "format": "short",
-   "topic": "Overthinking kyun hoti hai aur kaise rokein",
-   "pillar": "overthinking",
-   "title": "Overthinking Rokne Ka 5-Minute Formula #Shorts",
-   "video_id": null
-  },
   {
    "date": "2026-11-05 08:29",
    "format": "long",
@@ -515,8 +508,16 @@
    "pillar": "overthinking",
    "title": "Breakup Ke Baad Overthinking Kyun Hoti Hai? Kaise Rokein? (Part 3) #Shorts",
    "video_id": "UhYfHBS0788"
+  },
+  {
+   "date": "2026-12-01 05:34",
+   "format": "short",
+   "topic": "Emergency fund kyun zaroori hai aur kaise banayein",
+   "pillar": "money",
+   "title": "Emergency Fund Kaise Banayein | Simple Salary Tips #Shorts",
+   "video_id": "uqsNYJZLZTQ"
   }
  ],
- "story_n": 3,
+ "story_n": 4,
  "series_queue": []
 }
