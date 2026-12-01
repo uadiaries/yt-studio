@@ -173,6 +173,7 @@ def run(fmt, mock=False, outdir=None):
             plan["cover"] = fetch_cover(img, os.path.join(outdir, "cover.png")) if img else None
         print(f"  script ready: {len(plan['scenes'])} scenes, title: {plan['title']}")
         vm = voice_map(plan)
+        tts.GEMINI_SPEED = float(CFG.get("gemini_speed", 1.0))
 
         def narrate(engine):
             durs, evs = [], []

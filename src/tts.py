@@ -47,6 +47,9 @@ def duration(path):
     return float(r.stdout.strip())
 
 
+GEMINI_SPEED = 1.0
+
+
 def synth_gemini(text, voice, models, style, out, tries=4):
     """Gemini TTS (expressive). Returns [] (no word timings; timeline estimates them)."""
     key = os.environ["GEMINI_API_KEY"]
@@ -67,7 +70,8 @@ def synth_gemini(text, voice, models, style, out, tries=4):
                         raise ValueError("audio too short")
                     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-",
                                     "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
-                                           "silenceremove=start_periods=1:start_threshold=-50dB,areverse",
+                                           "silenceremove=start_periods=1:start_threshold=-50dB,areverse"
+                                           + (f",atempo={GEMINI_SPEED}" if GEMINI_SPEED != 1.0 else ""),
                                     "-b:a", "128k", out], input=pcm, check=True)
                     return []
                 last = f"{m}: {r.status_code} {r.text[:160]}"
