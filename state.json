@@ -1,5 +1,5 @@
 {
- "palette_i": 63,
+ "palette_i": 64,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -34,18 +34,11 @@
    "Overthinking kyun hoti hai aur kaise rokein",
    "Overthinking kyun hoti hai aur kaise rokein",
    "Overthinking kyun hoti hai aur kaise rokein",
-   "Emergency fund kyun zaroori hai aur kaise banayein"
+   "Emergency fund kyun zaroori hai aur kaise banayein",
+   "Ghar ke kaam ka bojh barabar kaise baantein"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-05 12:49",
-   "format": "short",
-   "topic": "Ghar ka mental load kya hota hai",
-   "pillar": "mental_load",
-   "title": "Ghar ka Mental Load kam karne ki ek simple tip #Shorts",
-   "video_id": null
-  },
   {
    "date": "2026-11-05 13:12",
    "format": "long",
@@ -517,8 +510,16 @@
    "pillar": "ebook",
    "title": "Apna Pehla Ebook Kaise Banayein? Bina Writing Skill Ke...",
    "video_id": "NmLn--gxxe8"
+  },
+  {
+   "date": "2026-12-02 04:31",
+   "format": "short",
+   "topic": "Ghar ke kaam ka bojh barabar kaise baantein",
+   "pillar": "mental_load",
+   "title": "Ghar ke kaam ka bojh barabar kaise baantein? #Shorts",
+   "video_id": "D1xu08tqnrY"
   }
  ],
- "story_n": 4,
+ "story_n": 5,
  "series_queue": []
 }
