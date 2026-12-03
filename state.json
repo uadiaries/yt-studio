@@ -1,5 +1,5 @@
 {
- "palette_i": 66,
+ "palette_i": 67,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -24,7 +24,8 @@
    "Ghar ka weekly planner kaise banayein",
    "Apni boundaries kaise banayein",
    "AI se apna pehla ebook banane ke simple steps",
-   "Mental peace ke liye digital detox"
+   "Mental peace ke liye digital detox",
+   "Impulse shopping rokne ke 5 tareeke"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -41,14 +42,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-05 16:36",
-   "format": "short",
-   "topic": "Roz ki 10 minute ki self-care routine",
-   "pillar": "selfcare",
-   "title": "Roz ka 10 minute wala self-care routine #Shorts",
-   "video_id": null
-  },
   {
    "date": "2026-11-05 16:58",
    "format": "short",
@@ -520,6 +513,14 @@
    "pillar": "overthinking",
    "title": "Breakup ke baad overthinking kaise rokein? (Part 1) #Shorts",
    "video_id": "DioatIG_WZY"
+  },
+  {
+   "date": "2026-12-03 14:37",
+   "format": "long",
+   "topic": "Impulse shopping rokne ke 5 tareeke",
+   "pillar": "money",
+   "title": "Salary aate hi gayab kyun? Rok lo yeh aadat!",
+   "video_id": "eNY0FjnzPcs"
   }
  ],
  "story_n": 6,
