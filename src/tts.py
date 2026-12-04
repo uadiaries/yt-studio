@@ -38,7 +38,28 @@ def synth(text, voice, rate, out, tries=5):
             last = e
         print(f"  tts retry {i + 1}: {last}")
         time.sleep(3 * (i + 1))
-    raise RuntimeError(f"TTS failed: {last}")
+    # last resort: Google Translate voice (no word timings, one voice; per-character pitch still applies)
+    try:
+        return synth_gtts(text, out, rate)
+    except Exception as e:  # noqa: BLE001
+        raise RuntimeError(f"TTS failed: {last}; gTTS: {e!r}")
+
+
+def synth_gtts(text, out, rate="+0%"):
+    from gtts import gTTS
+    raw = out + ".gtts.mp3"
+    gTTS(text=text, lang="hi").save(raw)
+    try:
+        pct = int(str(rate).replace("%", "").replace("+", "") or 0)
+    except ValueError:
+        pct = 0
+    tempo = max(1.0, min(1.6, 1 + pct / 100))
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af",
+                    "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse"
+                    + (f",atempo={tempo:.3f}" if tempo != 1.0 else ""), "-b:a", "128k", out], check=True)
+    os.remove(raw)
+    print("  (edge-tts unavailable, used gTTS for this line)")
+    return []
 
 
 def duration(path):
