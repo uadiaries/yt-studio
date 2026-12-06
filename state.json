@@ -1,5 +1,5 @@
 {
- "palette_i": 71,
+ "palette_i": 72,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -42,18 +42,11 @@
    "Ghar ke kaam ka bojh barabar kaise baantein",
    "Breakup ke baad baar baar sochna kaise band karein",
    "Breakup ke baad baar baar sochna kaise band karein",
-   "Breakup ke baad baar baar sochna kaise band karein"
+   "Breakup ke baad baar baar sochna kaise band karein",
+   "Mahine ke end tak paise kyun nahi bachte"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-06 16:49",
-   "format": "short",
-   "topic": "Roz ki to-do list se stress kaise kam karein",
-   "pillar": "mental_load",
-   "title": "Roz Ki To-Do List Se Stress Kam Karne Ka Tareeka #Shorts",
-   "video_id": "Zk7LDyFy7gM"
-  },
   {
    "date": "2026-11-07 03:22",
    "format": "short",
@@ -525,8 +518,16 @@
    "pillar": "selfcare",
    "title": "Sabko khush karke khud ko bhool gayi? Ye aadat badlo!",
    "video_id": "1DVLr8Jl3KA"
+  },
+  {
+   "date": "2026-12-06 03:01",
+   "format": "short",
+   "topic": "Mahine ke end tak paise kyun nahi bachte",
+   "pillar": "money",
+   "title": "Mahine Ke Aakhiri Din Aur Khali Pocket? Dekho Yeh Sach! #Shorts",
+   "video_id": "rQSgoUH_22E"
   }
  ],
- "story_n": 6,
+ "story_n": 7,
  "series_queue": []
 }
