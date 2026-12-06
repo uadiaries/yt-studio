@@ -1,5 +1,5 @@
 {
- "palette_i": 72,
+ "palette_i": 73,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -27,7 +27,8 @@
    "Mental peace ke liye digital detox",
    "Impulse shopping rokne ke 5 tareeke",
    "Mehmaan aur tyohaar ke stress ko kaise handle karein",
-   "Khud se pyaar karna kaise shuru karein"
+   "Khud se pyaar karna kaise shuru karein",
+   "Ebook ka topic kaise chunein jo log sach mein kharidein"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -47,14 +48,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-07 03:22",
-   "format": "short",
-   "topic": "50/30/20 budget rule simple tareeke se",
-   "pillar": "money",
-   "title": "50-30-20 Rule Se Karo Budgeting Easy #Shorts",
-   "video_id": "bSXL5QYq_Fc"
-  },
   {
    "date": "2026-11-07 13:36",
    "format": "long",
@@ -526,6 +519,14 @@
    "pillar": "money",
    "title": "Mahine Ke Aakhiri Din Aur Khali Pocket? Dekho Yeh Sach! #Shorts",
    "video_id": "rQSgoUH_22E"
+  },
+  {
+   "date": "2026-12-06 13:36",
+   "format": "long",
+   "topic": "Ebook ka topic kaise chunein jo log sach mein kharidein",
+   "pillar": "ebook",
+   "title": "Ebook Banayi Par Biki Kyun Nahi? Sahi Topic Ka Raaz",
+   "video_id": "HJt3sV1P43w"
   }
  ],
  "story_n": 7,
