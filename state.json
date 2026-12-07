@@ -1,5 +1,5 @@
 {
- "palette_i": 73,
+ "palette_i": 74,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -44,18 +44,11 @@
    "Breakup ke baad baar baar sochna kaise band karein",
    "Breakup ke baad baar baar sochna kaise band karein",
    "Breakup ke baad baar baar sochna kaise band karein",
-   "Mahine ke end tak paise kyun nahi bachte"
+   "Mahine ke end tak paise kyun nahi bachte",
+   "Roz ki to-do list se stress kaise kam karein"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-07 13:36",
-   "format": "long",
-   "topic": "Breakup ke baad baar baar sochna kaise band karein",
-   "pillar": "overthinking",
-   "title": "Breakup ke baad overthinking kaise rokein? Simple steps",
-   "video_id": "oGiMXXzSSt4"
-  },
   {
    "date": "2026-11-07 16:05",
    "format": "short",
@@ -527,8 +520,16 @@
    "pillar": "ebook",
    "title": "Ebook Banayi Par Biki Kyun Nahi? Sahi Topic Ka Raaz",
    "video_id": "HJt3sV1P43w"
+  },
+  {
+   "date": "2026-12-07 03:09",
+   "format": "short",
+   "topic": "Roz ki to-do list se stress kaise kam karein",
+   "pillar": "mental_load",
+   "title": "Roz ki to-do list se stress kaise kam karein? #Shorts",
+   "video_id": "2e_OwA2mUeo"
   }
  ],
- "story_n": 7,
+ "story_n": 8,
  "series_queue": []
 }
