@@ -1,5 +1,5 @@
 {
- "palette_i": 75,
+ "palette_i": 76,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -46,18 +46,11 @@
    "Breakup ke baad baar baar sochna kaise band karein",
    "Breakup ke baad baar baar sochna kaise band karein",
    "Mahine ke end tak paise kyun nahi bachte",
-   "Roz ki to-do list se stress kaise kam karein"
+   "Roz ki to-do list se stress kaise kam karein",
+   "Self-care selfish nahi hai, kyun"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-08 03:27",
-   "format": "short",
-   "topic": "Sab kuch akele sambhalne ki aadat kaise chhodein",
-   "pillar": "mental_load",
-   "title": "Sab Kuch Akele Sambhalna Band Karo! #Shorts",
-   "video_id": "6kHvQuMSmc4"
-  },
   {
    "date": "2026-11-08 13:45",
    "format": "long",
@@ -529,8 +522,1120 @@
    "pillar": "overthinking",
    "title": "Har chhota decision lene mein itna darr kyun lagta hai?",
    "video_id": "mZrCMxdyx0M"
+  },
+  {
+   "date": "2026-12-08 03:06",
+   "format": "short",
+   "topic": "Self-care selfish nahi hai, kyun",
+   "pillar": "selfcare",
+   "title": "Self-care selfish kyu nahi hai? Janein sach! (Part 1) #Shorts",
+   "video_id": "4Jwjm7BQ9po"
   }
  ],
- "story_n": 8,
- "series_queue": []
+ "story_n": 9,
+ "series_queue": [
+  {
+   "title": "Self-care selfish kyu nahi hai? Janein sach! (Part 2)",
+   "cover_hook": "Khud ke liye waqt lena galat hai?",
+   "tags": [
+    "selfcare",
+    "mentalhealth",
+    "womenwellness",
+    "mindset"
+   ],
+   "series": "Sana Ka SelfCare",
+   "part": 2,
+   "total_parts": 3,
+   "mood": "day",
+   "characters": {
+    "uzma": {
+     "kind": "hijab",
+     "skin": "wheat",
+     "top": "black",
+     "bottom": "navy",
+     "hair": "black",
+     "accent": "maroon"
+    },
+    "sana": {
+     "kind": "woman",
+     "skin": "light",
+     "top": "lavender",
+     "bottom": "navy",
+     "hair": "brown",
+     "accent": "purple"
+    }
+   },
+   "hud": [
+    {
+     "l": "STRESS LEVEL",
+     "v": "90%"
+    }
+   ],
+   "scenes": [
+    {
+     "hi": "पिछली बार हमने देखा सणा गिल्ट की वजह से थकी हुई थी।",
+     "en": "Pichli baar humne dekha Sana guilt ki wajah se thaki hui thi.",
+     "hi_tokens": [
+      "पिछली",
+      "बार",
+      "हमने",
+      "देखा",
+      "सणा",
+      "गिल्ट",
+      "की",
+      "वजह",
+      "से",
+      "थकी",
+      "हुई",
+      "थी।"
+     ],
+     "en_tokens": [
+      "Pichli",
+      "baar",
+      "humne",
+      "dekha",
+      "Sana",
+      "guilt",
+      "ki",
+      "wajah",
+      "se",
+      "thaki",
+      "hui",
+      "thi."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "bedroom",
+     "mood": "day",
+     "shot": "wide",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "neutral",
+     "emo2": "sad",
+     "pose": "wave",
+     "prop": null
+    },
+    {
+     "hi": "उज़मा, आज फिर चिड़चिड़ापन हो रहा है, गुस्सा आ रहा है!",
+     "en": "Uzma, aaj phir chidchidapan ho raha hai, gussa aa raha hai!",
+     "hi_tokens": [
+      "उज़मा,",
+      "आज",
+      "फिर",
+      "चिड़चिड़ापन",
+      "हो",
+      "रहा",
+      "है,",
+      "गुस्सा",
+      "आ",
+      "रहा",
+      "है!"
+     ],
+     "en_tokens": [
+      "Uzma,",
+      "aaj",
+      "phir",
+      "chidchidapan",
+      "ho",
+      "raha",
+      "hai,",
+      "gussa",
+      "aa",
+      "raha",
+      "hai!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "bedroom",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "angry",
+     "emo2": "worried",
+     "pose": "stress",
+     "prop": null,
+     "icon": "face_stress"
+    },
+    {
+     "hi": "ये सब खुद को इग्नोर करने की वजह से हो रहा है।",
+     "en": "Ye sab khud ko ignore karne ki wajah se ho raha hai.",
+     "hi_tokens": [
+      "ये",
+      "सब",
+      "खुद",
+      "को",
+      "इग्नोर",
+      "करने",
+      "की",
+      "वजह",
+      "से",
+      "हो",
+      "रहा",
+      "है।"
+     ],
+     "en_tokens": [
+      "Ye",
+      "sab",
+      "khud",
+      "ko",
+      "ignore",
+      "karne",
+      "ki",
+      "wajah",
+      "se",
+      "ho",
+      "raha",
+      "hai."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "bedroom",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "thinking",
+     "emo2": "sad",
+     "pose": "think",
+     "prop": null
+    },
+    {
+     "hi": "पर शुरुआत कहाँ से करूँ? कुछ समझ नहीं आ रहा!",
+     "en": "Par shuruat kahan se karu? Kuch samajh nahi aa raha!",
+     "hi_tokens": [
+      "पर",
+      "शुरुआत",
+      "कहाँ",
+      "से",
+      "करूँ?",
+      "कुछ",
+      "समझ",
+      "नहीं",
+      "आ",
+      "रहा!"
+     ],
+     "en_tokens": [
+      "Par",
+      "shuruat",
+      "kahan",
+      "se",
+      "karu?",
+      "Kuch",
+      "samajh",
+      "nahi",
+      "aa",
+      "raha!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "mid",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "worried",
+     "emo2": "happy",
+     "pose": "shrug",
+     "prop": null
+    },
+    {
+     "hi": "रोज़ सिर्फ पंद्रह मिनट अपने माइंड और बॉडी को दो!",
+     "en": "Roz sirf pandrah minute apne mind aur body ko do!",
+     "hi_tokens": [
+      "रोज़",
+      "सिर्फ",
+      "पंद्रह",
+      "मिनट",
+      "अपने",
+      "माइंड",
+      "और",
+      "बॉडी",
+      "को",
+      "दो!"
+     ],
+     "en_tokens": [
+      "Roz",
+      "sirf",
+      "pandrah",
+      "minute",
+      "apne",
+      "mind",
+      "aur",
+      "body",
+      "ko",
+      "do!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "close",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "thinking",
+     "pose": "point",
+     "prop": null,
+     "chips": [
+      "15 Min Daily",
+      "Mind Care",
+      "Body Care"
+     ]
+    },
+    {
+     "hi": "पंद्रह मिनट में क्या ही बदल जाएगा उज़मा?",
+     "en": "Pandrah minute mein kya hi badal jayega Uzma?",
+     "hi_tokens": [
+      "पंद्रह",
+      "मिनट",
+      "में",
+      "क्या",
+      "ही",
+      "बदल",
+      "जाएगा",
+      "उज़मा?"
+     ],
+     "en_tokens": [
+      "Pandrah",
+      "minute",
+      "mein",
+      "kya",
+      "hi",
+      "badal",
+      "jayega",
+      "Uzma?"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "wide",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "thinking",
+     "emo2": "happy",
+     "pose": "think",
+     "prop": null
+    },
+    {
+     "hi": "छोटी-छोटी आदतें ही बड़ा कॉन्फिडेंस बढ़ाती हैं, सुनो!",
+     "en": "Choti-choti aadatein hi bada confidence padhati hain, suno!",
+     "hi_tokens": [
+      "छोटी-छोटी",
+      "आदतें",
+      "ही",
+      "बड़ा",
+      "कॉन्फिडेंस",
+      "बढ़ाती",
+      "हैं,",
+      "सुनो!"
+     ],
+     "en_tokens": [
+      "Choti-choti",
+      "aadatein",
+      "hi",
+      "bada",
+      "confidence",
+      "padhati",
+      "hain,",
+      "suno!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "neutral",
+     "pose": "wave",
+     "prop": null,
+     "icon": "sparkle"
+    },
+    {
+     "hi": "क्या सिर्फ चाय शांति से पीना भी सेल्फ केयर है?",
+     "en": "Kya sirf chai shanti se peena bhi self care hai?",
+     "hi_tokens": [
+      "क्या",
+      "सिर्फ",
+      "चाय",
+      "शांति",
+      "से",
+      "पीना",
+      "भी",
+      "सेल्फ",
+      "केयर",
+      "है?"
+     ],
+     "en_tokens": [
+      "Kya",
+      "sirf",
+      "chai",
+      "shanti",
+      "se",
+      "peena",
+      "bhi",
+      "self",
+      "care",
+      "hai?"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "surprised",
+     "emo2": "happy",
+     "pose": "heart",
+     "prop": null
+    },
+    {
+     "hi": "हाँ बिल्कुल! बिना किसी गिल्ट के चाय का मज़ा लेना!",
+     "en": "Haan bilkul! Bina kisi guilt ke chai ka maza lena!",
+     "hi_tokens": [
+      "हाँ",
+      "बिल्कुल!",
+      "बिना",
+      "किसी",
+      "गिल्ट",
+      "के",
+      "चाय",
+      "का",
+      "मज़ा",
+      "लेना!"
+     ],
+     "en_tokens": [
+      "Haan",
+      "bilkul!",
+      "Bina",
+      "kisi",
+      "guilt",
+      "ke",
+      "chai",
+      "ka",
+      "maza",
+      "lena!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "point",
+     "prop": null
+    },
+    {
+     "hi": "अरे वाह! ये तो बहुत आसान लग रहा है।",
+     "en": "Are wah! Ye to bahut aasan lag raha hai.",
+     "hi_tokens": [
+      "अरे",
+      "वाह!",
+      "ये",
+      "तो",
+      "बहुत",
+      "आसान",
+      "लग",
+      "रहा",
+      "है।"
+     ],
+     "en_tokens": [
+      "Are",
+      "wah!",
+      "Ye",
+      "to",
+      "bahut",
+      "aasan",
+      "lag",
+      "raha",
+      "hai."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "hands_up",
+     "prop": null,
+     "hud": [
+      {
+       "l": "STRESS LEVEL",
+       "v": "40%"
+      }
+     ]
+    },
+    {
+     "hi": "लेकिन सही हैबिट्स कैसे बनाएं? यही तो असली सीक्रेट है!",
+     "en": "Lekin sahi habits kaise banaye? Yahi to asli secret hai!",
+     "hi_tokens": [
+      "लेकिन",
+      "सही",
+      "हैबिट्स",
+      "कैसे",
+      "बनाएं?",
+      "यही",
+      "तो",
+      "असली",
+      "सीक्रेट",
+      "है!"
+     ],
+     "en_tokens": [
+      "Lekin",
+      "sahi",
+      "habits",
+      "kaise",
+      "banaye?",
+      "Yahi",
+      "to",
+      "asli",
+      "secret",
+      "hai!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "thinking",
+     "emo2": "thinking",
+     "pose": "think",
+     "prop": null
+    },
+    {
+     "hi": "क्या सणा सीख पाएगी सही आदतें? कल देखिए पार्ट तीन!",
+     "en": "Kya Sana seekh payegi sahi aadatein? Kal dekhiye part teen!",
+     "hi_tokens": [
+      "क्या",
+      "सणा",
+      "सीख",
+      "पाएगी",
+      "सही",
+      "आदतें?",
+      "कल",
+      "देखिए",
+      "पार्ट",
+      "तीन!"
+     ],
+     "en_tokens": [
+      "Kya",
+      "Sana",
+      "seekh",
+      "payegi",
+      "sahi",
+      "aadatein?",
+      "Kal",
+      "dekhiye",
+      "part",
+      "teen!"
+     ],
+     "story": true,
+     "kind": "cta",
+     "bg": "abstract",
+     "mood": "night",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "book",
+     "prop": "book",
+     "badge": "Part 3 Kal!",
+     "price": "₹99",
+     "product_title": "A Guide to Self-Care: Glow From Within"
+    }
+   ],
+   "intro": "",
+   "topic": {
+    "pillar": "selfcare",
+    "topic": "Self-care selfish nahi hai, kyun"
+   },
+   "product_key": "self_care"
+  },
+  {
+   "title": "Self-care selfish kyu nahi hai? Janein sach! (Part 3)",
+   "cover_hook": "Khud ke liye waqt lena galat hai?",
+   "tags": [
+    "selfcare",
+    "mentalhealth",
+    "womenwellness",
+    "mindset"
+   ],
+   "series": "Sana Ka SelfCare",
+   "part": 3,
+   "total_parts": 3,
+   "mood": "day",
+   "characters": {
+    "uzma": {
+     "kind": "hijab",
+     "skin": "wheat",
+     "top": "black",
+     "bottom": "navy",
+     "hair": "black",
+     "accent": "maroon"
+    },
+    "sana": {
+     "kind": "woman",
+     "skin": "light",
+     "top": "lavender",
+     "bottom": "navy",
+     "hair": "brown",
+     "accent": "purple"
+    }
+   },
+   "hud": [
+    {
+     "l": "STRESS LEVEL",
+     "v": "90%"
+    }
+   ],
+   "scenes": [
+    {
+     "hi": "पिछली बार उज़मा ने सणा को आसान हैबिट्स का सीक्रेट बताया।",
+     "en": "Pichli baar Uzma ne Sana ko aasan habits ka secret bataya.",
+     "hi_tokens": [
+      "पिछली",
+      "बार",
+      "उज़मा",
+      "ने",
+      "सणा",
+      "को",
+      "आसान",
+      "हैबिट्स",
+      "का",
+      "सीक्रेट",
+      "बताया।"
+     ],
+     "en_tokens": [
+      "Pichli",
+      "baar",
+      "Uzma",
+      "ne",
+      "Sana",
+      "ko",
+      "aasan",
+      "habits",
+      "ka",
+      "secret",
+      "bataya."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "wide",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "wave",
+     "prop": null
+    },
+    {
+     "hi": "उज़मा! आज मैंने दस मिनट अपने लिए निकाले, बहुत सुकून मिला!",
+     "en": "Uzma! Aaj maine das minute apne liye nikale, bahut sukoon mila!",
+     "hi_tokens": [
+      "उज़मा!",
+      "आज",
+      "मैंने",
+      "दस",
+      "मिनट",
+      "अपने",
+      "लिए",
+      "निकाले,",
+      "बहुत",
+      "सुकून",
+      "मिला!"
+     ],
+     "en_tokens": [
+      "Uzma!",
+      "Aaj",
+      "maine",
+      "das",
+      "minute",
+      "apne",
+      "liye",
+      "nikale,",
+      "bahut",
+      "sukoon",
+      "mila!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "heart",
+     "prop": null,
+     "icon": "face_happy",
+     "hud": [
+      {
+       "l": "STRESS LEVEL",
+       "v": "10%"
+      }
+     ]
+    },
+    {
+     "hi": "देखा? जब तुम ख़ुश रहोगी, तभी सब ख़ुश रहेंगे!",
+     "en": "Dekha? Jab tum khush rahogi, tabhi sab khush rahenge!",
+     "hi_tokens": [
+      "देखा?",
+      "जब",
+      "तुम",
+      "ख़ुश",
+      "रहोगी,",
+      "तभी",
+      "सब",
+      "ख़ुश",
+      "रहेंगे!"
+     ],
+     "en_tokens": [
+      "Dekha?",
+      "Jab",
+      "tum",
+      "khush",
+      "rahogi,",
+      "tabhi",
+      "sab",
+      "khush",
+      "rahenge!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "point",
+     "prop": null
+    },
+    {
+     "hi": "अब मुझे बिल्कुल भी गिल्ट महसूस नहीं हो रहा।",
+     "en": "Ab mujhe bilkul bhi guilt mehsus nahi ho raha.",
+     "hi_tokens": [
+      "अब",
+      "मुझे",
+      "बिल्कुल",
+      "भी",
+      "गिल्ट",
+      "महसूस",
+      "नहीं",
+      "हो",
+      "रहा।"
+     ],
+     "en_tokens": [
+      "Ab",
+      "mujhe",
+      "bilkul",
+      "bhi",
+      "guilt",
+      "mehsus",
+      "nahi",
+      "ho",
+      "raha."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "hands_up",
+     "prop": null
+    },
+    {
+     "hi": "सेल्फ़-केयर कोई मतलबी काम नहीं, ये ज़रूरत है!",
+     "en": "Self-care koi matlabi kaam nahi, ye zaroorat hai!",
+     "hi_tokens": [
+      "सेल्फ़-केयर",
+      "कोई",
+      "मतलबी",
+      "काम",
+      "नहीं,",
+      "ये",
+      "ज़रूरत",
+      "है!"
+     ],
+     "en_tokens": [
+      "Self-care",
+      "koi",
+      "matlabi",
+      "kaam",
+      "nahi,",
+      "ye",
+      "zaroorat",
+      "hai!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "wave",
+     "prop": null,
+     "badge": "Self-Care Zaroori"
+    },
+    {
+     "hi": "तीन सिंपल रूल्स जो हर लड़की को अपनाने चाहिए।",
+     "en": "Teen simple rules jo har ladki ko apnane chahiye.",
+     "hi_tokens": [
+      "तीन",
+      "सिंपल",
+      "रूल्स",
+      "जो",
+      "हर",
+      "लड़की",
+      "को",
+      "अपनाने",
+      "चाहिए।"
+     ],
+     "en_tokens": [
+      "Teen",
+      "simple",
+      "rules",
+      "jo",
+      "har",
+      "ladki",
+      "ko",
+      "apnane",
+      "chahiye."
+     ],
+     "story": true,
+     "kind": "card",
+     "bg": "abstract",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "point",
+     "prop": null,
+     "card": {
+      "title": "SELF CARE RULES",
+      "lines": [
+       "Roz 15 min apne liye",
+       "Bina guilt aaram karo",
+       "Mind body ka khayal"
+      ]
+     }
+    },
+    {
+     "hi": "सच में उज़मा, मेरा कॉन्फिडेंस भी वापस आ गया!",
+     "en": "Sach mein Uzma, mera confidence bhi wapas aa gaya!",
+     "hi_tokens": [
+      "सच",
+      "में",
+      "उज़मा,",
+      "मेरा",
+      "कॉन्फिडेंस",
+      "भी",
+      "वापस",
+      "आ",
+      "गया!"
+     ],
+     "en_tokens": [
+      "Sach",
+      "mein",
+      "Uzma,",
+      "mera",
+      "confidence",
+      "bhi",
+      "wapas",
+      "aa",
+      "gaya!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "heart",
+     "prop": null
+    },
+    {
+     "hi": "माइंड और बॉडी दोनों का ख़याल रखना बहुत ज़रूरी है!",
+     "en": "Mind aur body dono ka khayal rakna bahut zaroori hai!",
+     "hi_tokens": [
+      "माइंड",
+      "और",
+      "बॉडी",
+      "दोनों",
+      "का",
+      "ख़याल",
+      "रखना",
+      "बहुत",
+      "ज़रूरी",
+      "है!"
+     ],
+     "en_tokens": [
+      "Mind",
+      "aur",
+      "body",
+      "dono",
+      "ka",
+      "khayal",
+      "rakna",
+      "bahut",
+      "zaroori",
+      "hai!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "point",
+     "prop": null
+    },
+    {
+     "hi": "मुझे भी ऐसी आसान आदतें रोज़ फॉलो करनी हैं!",
+     "en": "Mujhe bhi aisi aasan aadatein roz follow karni hain!",
+     "hi_tokens": [
+      "मुझे",
+      "भी",
+      "ऐसी",
+      "आसान",
+      "आदतें",
+      "रोज़",
+      "फॉलो",
+      "करनी",
+      "हैं!"
+     ],
+     "en_tokens": [
+      "Mujhe",
+      "bhi",
+      "aisi",
+      "aasan",
+      "aadatein",
+      "roz",
+      "follow",
+      "karni",
+      "hain!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "mid",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "hands_up",
+     "prop": null
+    },
+    {
+     "hi": "ऐसी ही गाइड Uzma Azreen Studio के स्टोर पर है।",
+     "en": "Aisi hi guide Uzma Azreen Studio ke store par hai.",
+     "hi_tokens": [
+      "ऐसी",
+      "ही",
+      "गाइड",
+      "Uzma",
+      "Azreen",
+      "Studio",
+      "के",
+      "स्टोर",
+      "पर",
+      "है।"
+     ],
+     "en_tokens": [
+      "Aisi",
+      "hi",
+      "guide",
+      "Uzma",
+      "Azreen",
+      "Studio",
+      "ke",
+      "store",
+      "par",
+      "hai."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "wide",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "book",
+     "prop": "book"
+    },
+    {
+     "hi": "A Guide to Self-Care बुक से तुम भी ग्लो करो!",
+     "en": "A Guide to Self-Care book se tum bhi glow karo!",
+     "hi_tokens": [
+      "A",
+      "Guide",
+      "to",
+      "Self-Care",
+      "बुक",
+      "से",
+      "तुम",
+      "भी",
+      "ग्लो",
+      "करो!"
+     ],
+     "en_tokens": [
+      "A",
+      "Guide",
+      "to",
+      "Self-Care",
+      "book",
+      "se",
+      "tum",
+      "bhi",
+      "glow",
+      "karo!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "heart",
+     "prop": "book"
+    },
+    {
+     "hi": "डिस्क्रिप्शन में लिंक है, आज ही डाउनलोड करें सिर्फ निन्यानवे रुपये में!",
+     "en": "Description mein link hai, aaj hi download karein sirf ninyanve rupaye mein!",
+     "hi_tokens": [
+      "डिस्क्रिप्शन",
+      "में",
+      "लिंक",
+      "है,",
+      "आज",
+      "ही",
+      "डाउनलोड",
+      "करें",
+      "सिर्फ",
+      "निन्यानवे",
+      "रुपये",
+      "में!"
+     ],
+     "en_tokens": [
+      "Description",
+      "mein",
+      "link",
+      "hai,",
+      "aaj",
+      "hi",
+      "download",
+      "karein",
+      "sirf",
+      "ninyanve",
+      "rupaye",
+      "mein!"
+     ],
+     "story": true,
+     "kind": "cta",
+     "bg": "abstract",
+     "mood": "night",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "point",
+     "prop": "book",
+     "badge": "Link in Description!",
+     "price": "₹99",
+     "product_title": "A Guide to Self-Care: Glow From Within"
+    }
+   ],
+   "intro": "",
+   "topic": {
+    "pillar": "selfcare",
+    "topic": "Self-care selfish nahi hai, kyun"
+   },
+   "product_key": "self_care"
+  }
+ ]
 }
