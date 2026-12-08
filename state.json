@@ -1,5 +1,5 @@
 {
- "palette_i": 76,
+ "palette_i": 77,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -29,7 +29,8 @@
    "Mehmaan aur tyohaar ke stress ko kaise handle karein",
    "Khud se pyaar karna kaise shuru karein",
    "Ebook ka topic kaise chunein jo log sach mein kharidein",
-   "Decision lene mein dar kyun lagta hai"
+   "Decision lene mein dar kyun lagta hai",
+   "Credit card ko samajhdari se kaise use karein"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -51,14 +52,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-08 13:45",
-   "format": "long",
-   "topic": "Emergency fund kyun zaroori hai aur kaise banayein",
-   "pillar": "money",
-   "title": "Mushkil Waqt Mein Paise Ki Tension Khatam! Emergency Fund Guide",
-   "video_id": "UGhbFsUrG9c"
-  },
   {
    "date": "2026-11-08 16:03",
    "format": "short",
@@ -530,6 +523,14 @@
    "pillar": "selfcare",
    "title": "Self-care selfish kyu nahi hai? Janein sach! (Part 1) #Shorts",
    "video_id": "4Jwjm7BQ9po"
+  },
+  {
+   "date": "2026-12-08 14:02",
+   "format": "long",
+   "topic": "Credit card ko samajhdari se kaise use karein",
+   "pillar": "money",
+   "title": "Credit Card Ka Bill Dekh Kar Darr Lagta Hai? Smart Way To Use",
+   "video_id": "2jbhijxqCzY"
   }
  ],
  "story_n": 9,
