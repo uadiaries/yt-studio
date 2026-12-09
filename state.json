@@ -1,5 +1,5 @@
 {
- "palette_i": 78,
+ "palette_i": 79,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -30,7 +30,8 @@
    "Khud se pyaar karna kaise shuru karein",
    "Ebook ka topic kaise chunein jo log sach mein kharidein",
    "Decision lene mein dar kyun lagta hai",
-   "Credit card ko samajhdari se kaise use karein"
+   "Credit card ko samajhdari se kaise use karein",
+   "Working women ke liye time management tips"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -53,14 +54,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-09 03:23",
-   "format": "short",
-   "topic": "Subah ki achhi aadat jo mood badal deti hain",
-   "pillar": "selfcare",
-   "title": "Subah Ki Ek Aadat Jo Mood Badal De #Shorts",
-   "video_id": "xRBAGRIGq24"
-  },
   {
    "date": "2026-11-09 14:07",
    "format": "long",
@@ -532,6 +525,14 @@
    "pillar": "selfcare",
    "title": "Self-care selfish kyu nahi hai? Janein sach! (Part 2) #Shorts",
    "video_id": "BfNTm0lwK68"
+  },
+  {
+   "date": "2026-12-09 14:16",
+   "format": "long",
+   "topic": "Working women ke liye time management tips",
+   "pillar": "mental_load",
+   "title": "Working Women Hamesha Thaki Kyun Rehti Hain?",
+   "video_id": "_XTjNnzq5AE"
   }
  ],
  "story_n": 9,
