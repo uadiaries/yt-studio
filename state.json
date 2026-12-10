@@ -1,5 +1,5 @@
 {
- "palette_i": 80,
+ "palette_i": 81,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -31,7 +31,8 @@
    "Ebook ka topic kaise chunein jo log sach mein kharidein",
    "Decision lene mein dar kyun lagta hai",
    "Credit card ko samajhdari se kaise use karein",
-   "Working women ke liye time management tips"
+   "Working women ke liye time management tips",
+   "Chhoti baaton ka stress kaise handle karein"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -55,14 +56,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-09 16:31",
-   "format": "short",
-   "topic": "Emergency fund kyun zaroori hai aur kaise banayein",
-   "pillar": "money",
-   "title": "Emergency Fund Kaise Banayein? Simple Tip! #Shorts",
-   "video_id": "WkJkOncCplU"
-  },
   {
    "date": "2026-11-10 03:24",
    "format": "short",
@@ -534,6 +527,14 @@
    "pillar": "selfcare",
    "title": "Self-care selfish kyu nahi hai? Janein sach! (Part 3) #Shorts",
    "video_id": "TN8bcjfkgh4"
+  },
+  {
+   "date": "2026-12-10 14:32",
+   "format": "long",
+   "topic": "Chhoti baaton ka stress kaise handle karein",
+   "pillar": "overthinking",
+   "title": "Chhoti Chhoti Baaton Se Dimaag Heavy Kyun Hota Hai?",
+   "video_id": "oA_uODUlzkU"
   }
  ],
  "story_n": 9,
