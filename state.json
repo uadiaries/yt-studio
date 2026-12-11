@@ -1,5 +1,5 @@
 {
- "palette_i": 81,
+ "palette_i": 82,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -52,18 +52,11 @@
    "Roz ki to-do list se stress kaise kam karein",
    "Self-care selfish nahi hai, kyun",
    "Self-care selfish nahi hai, kyun",
-   "Self-care selfish nahi hai, kyun"
+   "Self-care selfish nahi hai, kyun",
+   "Impulse shopping rokne ke 5 tareeke"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-10 03:24",
-   "format": "short",
-   "topic": "Log kya kahenge ka darr kaise kam karein",
-   "pillar": "overthinking",
-   "title": "Log kya kahenge ka darr kaise hatayein #Shorts",
-   "video_id": "umazXRBl31s"
-  },
   {
    "date": "2026-11-10 13:55",
    "format": "long",
@@ -535,8 +528,16 @@
    "pillar": "overthinking",
    "title": "Chhoti Chhoti Baaton Se Dimaag Heavy Kyun Hota Hai?",
    "video_id": "oA_uODUlzkU"
+  },
+  {
+   "date": "2026-12-11 03:50",
+   "format": "short",
+   "topic": "Impulse shopping rokne ke 5 tareeke",
+   "pillar": "money",
+   "title": "Impulse shopping kaise rokein? 5 simple rules! #Shorts",
+   "video_id": "gfgfXvPYRK8"
   }
  ],
- "story_n": 9,
+ "story_n": 10,
  "series_queue": []
 }
