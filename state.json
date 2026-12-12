@@ -1,5 +1,5 @@
 {
- "palette_i": 83,
+ "palette_i": 84,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -54,18 +54,11 @@
    "Self-care selfish nahi hai, kyun",
    "Self-care selfish nahi hai, kyun",
    "Self-care selfish nahi hai, kyun",
-   "Impulse shopping rokne ke 5 tareeke"
+   "Impulse shopping rokne ke 5 tareeke",
+   "Sab kuch akele sambhalne ki aadat kaise chhodein"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-10 16:24",
-   "format": "short",
-   "topic": "Ghar ka weekly planner kaise banayein",
-   "pillar": "mental_load",
-   "title": "Ghar ka weekly planner kaise banayein #Shorts",
-   "video_id": "06LkUMey6BM"
-  },
   {
    "date": "2026-11-11 03:28",
    "format": "short",
@@ -537,8 +530,16 @@
    "pillar": "ebook",
    "title": "Ebook Ka Cover Kharaab Kyun Dikhta Hai? Simple Canva Trick",
    "video_id": "6c_brFg_km0"
+  },
+  {
+   "date": "2026-12-12 03:39",
+   "format": "short",
+   "topic": "Sab kuch akele sambhalne ki aadat kaise chhodein",
+   "pillar": "mental_load",
+   "title": "Sab Kuch Akele Sambhalne Ki Aadat Kaise Chhodein? #Shorts",
+   "video_id": "t6ProYO4rJQ"
   }
  ],
- "story_n": 10,
+ "story_n": 11,
  "series_queue": []
 }
