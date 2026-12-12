@@ -1,5 +1,5 @@
 {
- "palette_i": 84,
+ "palette_i": 85,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -33,7 +33,8 @@
    "Credit card ko samajhdari se kaise use karein",
    "Working women ke liye time management tips",
    "Chhoti baaton ka stress kaise handle karein",
-   "Ebook ka cover Canva par free mein kaise banayein"
+   "Ebook ka cover Canva par free mein kaise banayein",
+   "Journaling kaise shuru karein jab samajh na aaye kya likhein"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -59,14 +60,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-11 03:28",
-   "format": "short",
-   "topic": "Mahine ke end tak paise kyun nahi bachte",
-   "pillar": "money",
-   "title": "Month end tak paise kyun nahi bachte? #Shorts",
-   "video_id": "Ha8HqxVYtso"
-  },
   {
    "date": "2026-11-11 14:00",
    "format": "long",
@@ -538,6 +531,14 @@
    "pillar": "mental_load",
    "title": "Sab Kuch Akele Sambhalne Ki Aadat Kaise Chhodein? #Shorts",
    "video_id": "t6ProYO4rJQ"
+  },
+  {
+   "date": "2026-12-12 14:10",
+   "format": "long",
+   "topic": "Journaling kaise shuru karein jab samajh na aaye kya likhein",
+   "pillar": "journaling",
+   "title": "Diary kholte hi dimaag blank kyun hota hai?",
+   "video_id": "As-RSGok-vY"
   }
  ],
  "story_n": 11,
