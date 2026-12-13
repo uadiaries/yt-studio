@@ -1,5 +1,5 @@
 {
- "palette_i": 86,
+ "palette_i": 87,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -34,7 +34,8 @@
    "Working women ke liye time management tips",
    "Chhoti baaton ka stress kaise handle karein",
    "Ebook ka cover Canva par free mein kaise banayein",
-   "Journaling kaise shuru karein jab samajh na aaye kya likhein"
+   "Journaling kaise shuru karein jab samajh na aaye kya likhein",
+   "Chhoti SIP se saving ki shuruaat kaise karein"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -61,14 +62,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-12 03:30",
-   "format": "short",
-   "topic": "Thake hue hone par khud ko kaise sambhalein",
-   "pillar": "selfcare",
-   "title": "Thake Hue Hone Par Khud Ko Kaise Sambhalein | Self Care #Shorts",
-   "video_id": "CilgtEsR-K4"
-  },
   {
    "date": "2026-11-12 14:17",
    "format": "long",
@@ -540,6 +533,14 @@
    "pillar": "overthinking",
    "title": "Raat Ko Dimaag Band Kyun Nahi Hota? (Part 1) #Shorts",
    "video_id": "FRogRfbKHFY"
+  },
+  {
+   "date": "2026-12-13 13:44",
+   "format": "long",
+   "topic": "Chhoti SIP se saving ki shuruaat kaise karein",
+   "pillar": "money",
+   "title": "Sirf ₹500 se SIP shuru karein? Yeh galti mat karna!",
+   "video_id": "nZ303OlcdwA"
   }
  ],
  "story_n": 12,
