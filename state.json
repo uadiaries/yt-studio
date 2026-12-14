@@ -1,5 +1,5 @@
 {
- "palette_i": 88,
+ "palette_i": 89,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -35,7 +35,8 @@
    "Chhoti baaton ka stress kaise handle karein",
    "Ebook ka cover Canva par free mein kaise banayein",
    "Journaling kaise shuru karein jab samajh na aaye kya likhein",
-   "Chhoti SIP se saving ki shuruaat kaise karein"
+   "Chhoti SIP se saving ki shuruaat kaise karein",
+   "Madad maangna kamzori nahi hai"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -63,14 +64,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-12 16:33",
-   "format": "short",
-   "topic": "Impulse shopping rokne ke 5 tareeke",
-   "pillar": "money",
-   "title": "Impulse Shopping Rokne Ka 24-Hour Rule #Shorts",
-   "video_id": "gPD5aBvQTWQ"
-  },
   {
    "date": "2026-11-13 03:32",
    "format": "short",
@@ -542,6 +535,14 @@
    "pillar": "overthinking",
    "title": "Raat Ko Dimaag Band Kyun Nahi Hota? (Part 2) #Shorts",
    "video_id": "S0vF0PjIRCk"
+  },
+  {
+   "date": "2026-12-14 14:54",
+   "format": "long",
+   "topic": "Madad maangna kamzori nahi hai",
+   "pillar": "mental_load",
+   "title": "Har kaam akele karke bhi ghar mein sukoon kyun nahi?",
+   "video_id": "5Uq0h5wkeZg"
   }
  ],
  "story_n": 12,
