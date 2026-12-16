@@ -1,5 +1,5 @@
 {
- "palette_i": 91,
+ "palette_i": 92,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -62,18 +62,11 @@
    "Sab kuch akele sambhalne ki aadat kaise chhodein",
    "Raat ko dimaag band kyun nahi hota",
    "Raat ko dimaag band kyun nahi hota",
-   "Raat ko dimaag band kyun nahi hota"
+   "Raat ko dimaag band kyun nahi hota",
+   "Subah ki achhi aadat jo mood badal deti hain"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-13 16:24",
-   "format": "short",
-   "topic": "Mehmaan aur tyohaar ke stress ko kaise handle karein",
-   "pillar": "mental_load",
-   "title": "Mehmaan Aur Tyohaar Ka Stress Kaise Kam Karein? #Shorts",
-   "video_id": "1bQaC2KWvV8"
-  },
   {
    "date": "2026-11-14 03:25",
    "format": "short",
@@ -545,8 +538,16 @@
    "pillar": "ebook",
    "title": "Phone se digital product bechna sach mein mushkil hai?",
    "video_id": "E19hv4kSSXg"
+  },
+  {
+   "date": "2026-12-16 02:54",
+   "format": "short",
+   "topic": "Subah ki achhi aadat jo mood badal deti hain",
+   "pillar": "selfcare",
+   "title": "Subah Uthte Hi Mood Kharab Kyo Hota Hai? #Shorts",
+   "video_id": "fueMW6Ykxww"
   }
  ],
- "story_n": 12,
+ "story_n": 13,
  "series_queue": []
 }
