@@ -1,5 +1,5 @@
 {
- "palette_i": 93,
+ "palette_i": 94,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -64,18 +64,11 @@
    "Raat ko dimaag band kyun nahi hota",
    "Raat ko dimaag band kyun nahi hota",
    "Raat ko dimaag band kyun nahi hota",
-   "Subah ki achhi aadat jo mood badal deti hain"
+   "Subah ki achhi aadat jo mood badal deti hain",
+   "Ghar ka weekly planner kaise banayein"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-14 13:46",
-   "format": "long",
-   "topic": "Log kya kahenge ka darr kaise kam karein",
-   "pillar": "overthinking",
-   "title": "Log Kya Kahenge? Iss Darr Ko Hamesha Ke Liye Kaise Khatam Karein",
-   "video_id": "FnMlfWtNadU"
-  },
   {
    "date": "2026-11-14 16:10",
    "format": "short",
@@ -547,8 +540,16 @@
    "pillar": "money",
    "title": "Account se har mahine paise kahan gayab ho rahe?",
    "video_id": "heYdEOiwCls"
+  },
+  {
+   "date": "2026-12-17 02:57",
+   "format": "short",
+   "topic": "Ghar ka weekly planner kaise banayein",
+   "pillar": "mental_load",
+   "title": "Ghar ka weekly planner kaise banayein? Dimag halka karo! #Shorts",
+   "video_id": "qVhU4OlcQAc"
   }
  ],
- "story_n": 13,
+ "story_n": 14,
  "series_queue": []
 }
