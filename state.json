@@ -1,5 +1,5 @@
 {
- "palette_i": 94,
+ "palette_i": 95,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -38,7 +38,8 @@
    "Chhoti SIP se saving ki shuruaat kaise karein",
    "Madad maangna kamzori nahi hai",
    "Ghar baithe digital product bechne ki shuruaat kaise karein",
-   "Subscriptions aur chhupe kharche kaise pakdein"
+   "Subscriptions aur chhupe kharche kaise pakdein",
+   "Brain dump kya hota hai aur dimaag halka kaise hota hai"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -69,14 +70,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-14 16:10",
-   "format": "short",
-   "topic": "Na bolna seekhne ke aasan tareeke",
-   "pillar": "selfcare",
-   "title": "Na bolna kaise seekhein #Shorts",
-   "video_id": "4PWtxCXg_qY"
-  },
   {
    "date": "2026-11-15 03:24",
    "format": "short",
@@ -548,6 +541,14 @@
    "pillar": "mental_load",
    "title": "Ghar ka weekly planner kaise banayein? Dimag halka karo! #Shorts",
    "video_id": "qVhU4OlcQAc"
+  },
+  {
+   "date": "2026-12-17 13:33",
+   "format": "long",
+   "topic": "Brain dump kya hota hai aur dimaag halka kaise hota hai",
+   "pillar": "journaling",
+   "title": "Sir Bhari Aur Dimaag Thaka Kyun Lagta Hai?",
+   "video_id": "mmVMLwK8Vwo"
   }
  ],
  "story_n": 14,
