@@ -1,5 +1,5 @@
 {
- "palette_i": 95,
+ "palette_i": 96,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -66,18 +66,11 @@
    "Raat ko dimaag band kyun nahi hota",
    "Raat ko dimaag band kyun nahi hota",
    "Subah ki achhi aadat jo mood badal deti hain",
-   "Ghar ka weekly planner kaise banayein"
+   "Ghar ka weekly planner kaise banayein",
+   "Log kya kahenge ka darr kaise kam karein"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-15 03:24",
-   "format": "short",
-   "topic": "Working women ke liye time management tips",
-   "pillar": "mental_load",
-   "title": "Working women ke liye time management tip #Shorts",
-   "video_id": "CaacPOEiqls"
-  },
   {
    "date": "2026-11-15 13:59",
    "format": "long",
@@ -549,8 +542,1159 @@
    "pillar": "journaling",
    "title": "Sir Bhari Aur Dimaag Thaka Kyun Lagta Hai?",
    "video_id": "mmVMLwK8Vwo"
+  },
+  {
+   "date": "2026-12-18 02:56",
+   "format": "short",
+   "topic": "Log kya kahenge ka darr kaise kam karein",
+   "pillar": "overthinking",
+   "title": "Log Kya Kahenge? Overthinking Rokne Ka Tareeka (Part 1) #Shorts",
+   "video_id": "N4sC3ER6DSQ"
   }
  ],
- "story_n": 14,
- "series_queue": []
+ "story_n": 15,
+ "series_queue": [
+  {
+   "title": "Log Kya Kahenge? Overthinking Rokne Ka Tareeka (Part 2)",
+   "cover_hook": "Logon ke darr se ruk gayi?",
+   "tags": [
+    "overthinking",
+    "selfcare",
+    "mindset",
+    "healing"
+   ],
+   "series": "Sana Ka Darr",
+   "part": 2,
+   "total_parts": 3,
+   "mood": "day",
+   "characters": {
+    "sana": {
+     "kind": "woman",
+     "skin": "light",
+     "top": "sky",
+     "bottom": "navy",
+     "hair": "brown",
+     "accent": "blue"
+    },
+    "uzma": {
+     "kind": "hijab",
+     "skin": "wheat",
+     "top": "black",
+     "bottom": "navy",
+     "hair": "black",
+     "accent": "maroon"
+    }
+   },
+   "hud": [],
+   "scenes": [
+    {
+     "hi": "कल देखा था, सना लोगों के डर से घर में बंद थी।",
+     "en": "Kal dekha tha, Sana logon ke darr se ghar mein band thi.",
+     "hi_tokens": [
+      "कल",
+      "देखा",
+      "था,",
+      "सना",
+      "लोगों",
+      "के",
+      "डर",
+      "से",
+      "घर",
+      "में",
+      "बंद",
+      "थी।"
+     ],
+     "en_tokens": [
+      "Kal",
+      "dekha",
+      "tha,",
+      "Sana",
+      "logon",
+      "ke",
+      "darr",
+      "se",
+      "ghar",
+      "mein",
+      "band",
+      "thi."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "neutral",
+     "emo2": "sad",
+     "pose": "wave",
+     "prop": null,
+     "badge": "Pichhla Recap"
+    },
+    {
+     "hi": "उज़्मा, दिमाग बस एक ही सवाल दोहराता है... क्यों हुआ ऐसा?",
+     "en": "Uzma, dimaag bas ek hi sawal dohrata hai... kyon hua aisa?",
+     "hi_tokens": [
+      "उज़्मा,",
+      "दिमाग",
+      "बस",
+      "एक",
+      "ही",
+      "सवाल",
+      "दोहराता",
+      "है...",
+      "क्यों",
+      "हुआ",
+      "ऐसा?"
+     ],
+     "en_tokens": [
+      "Uzma,",
+      "dimaag",
+      "bas",
+      "ek",
+      "hi",
+      "sawal",
+      "dohrata",
+      "hai...",
+      "kyon",
+      "hua",
+      "aisa?"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "sad",
+     "emo2": "thinking",
+     "pose": "stress",
+     "prop": null,
+     "icon": "thought"
+    },
+    {
+     "hi": "पता है, इसे कहते हैं 'द व्हाई ट्रैप'... मतलब बेकार की उलझन।",
+     "en": "Pata hai, ise kehte hain 'The Why Trap'... matlab bekar ki uljhan.",
+     "hi_tokens": [
+      "पता",
+      "है,",
+      "इसे",
+      "कहते",
+      "हैं",
+      "'द",
+      "व्हाई",
+      "ट्रैप'...",
+      "मतलब",
+      "बेकार",
+      "की",
+      "उलझन।"
+     ],
+     "en_tokens": [
+      "Pata",
+      "hai,",
+      "ise",
+      "kehte",
+      "hain",
+      "'The",
+      "Why",
+      "Trap'...",
+      "matlab",
+      "bekar",
+      "ki",
+      "uljhan."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "neutral",
+     "emo2": "surprised",
+     "pose": "point",
+     "prop": null,
+     "chips": [
+      "Why ka chakkar",
+      "Dimaag ka trap"
+     ]
+    },
+    {
+     "hi": "व्हाई ट्रैप? मतलब मैं खुद को ही सज़ा दे रही हूँ?",
+     "en": "Why Trap? Matlab main khud ko hi saza de rahi hoon?",
+     "hi_tokens": [
+      "व्हाई",
+      "ट्रैप?",
+      "मतलब",
+      "मैं",
+      "खुद",
+      "को",
+      "ही",
+      "सज़ा",
+      "दे",
+      "रही",
+      "हूँ?"
+     ],
+     "en_tokens": [
+      "Why",
+      "Trap?",
+      "Matlab",
+      "main",
+      "khud",
+      "ko",
+      "hi",
+      "saza",
+      "de",
+      "rahi",
+      "hoon?"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "surprised",
+     "emo2": "neutral",
+     "pose": "think",
+     "prop": null
+    },
+    {
+     "hi": "हाँ! जब हम सोचते हैं 'मेरे साथ ही ऐसा क्यों हुआ?'",
+     "en": "Haan! Jab hum sochte hain 'mere saath hi aisa kyon hua?'",
+     "hi_tokens": [
+      "हाँ!",
+      "जब",
+      "हम",
+      "सोचते",
+      "हैं",
+      "'मेरे",
+      "साथ",
+      "ही",
+      "ऐसा",
+      "क्यों",
+      "हुआ?'"
+     ],
+     "en_tokens": [
+      "Haan!",
+      "Jab",
+      "hum",
+      "sochte",
+      "hain",
+      "'mere",
+      "saath",
+      "hi",
+      "aisa",
+      "kyon",
+      "hua?'"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "thinking",
+     "emo2": "worried",
+     "pose": "think",
+     "prop": null
+    },
+    {
+     "hi": "और फिर लगता है कि पूरी दुनिया मुझे ही ताक रही है!",
+     "en": "Aur phir lagta hai ki poori duniya mujhe hi taak rahi hai!",
+     "hi_tokens": [
+      "और",
+      "फिर",
+      "लगता",
+      "है",
+      "कि",
+      "पूरी",
+      "दुनिया",
+      "मुझे",
+      "ही",
+      "ताक",
+      "रही",
+      "है!"
+     ],
+     "en_tokens": [
+      "Aur",
+      "phir",
+      "lagta",
+      "hai",
+      "ki",
+      "poori",
+      "duniya",
+      "mujhe",
+      "hi",
+      "taak",
+      "rahi",
+      "hai!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "worried",
+     "emo2": "neutral",
+     "pose": "stress",
+     "prop": null,
+     "icon": "people"
+    },
+    {
+     "hi": "देखो, दुनिया अपने ही मसलों में बहुत बिज़ी रहती है हमेशा।",
+     "en": "Dekho, duniya apne hi maslon mein bahut busy rehti hai hamesha.",
+     "hi_tokens": [
+      "देखो,",
+      "दुनिया",
+      "अपने",
+      "ही",
+      "मसलों",
+      "में",
+      "बहुत",
+      "बिज़ी",
+      "रहती",
+      "है",
+      "हमेशा।"
+     ],
+     "en_tokens": [
+      "Dekho,",
+      "duniya",
+      "apne",
+      "hi",
+      "maslon",
+      "mein",
+      "bahut",
+      "busy",
+      "rehti",
+      "hai",
+      "hamesha."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "neutral",
+     "emo2": "thinking",
+     "pose": "shrug",
+     "prop": null
+    },
+    {
+     "hi": "तो मैं लोगों की नज़रों का सामना कैसे करूँ फिर?",
+     "en": "Toh main logon ki nazron ka saamna kaise karoon phir?",
+     "hi_tokens": [
+      "तो",
+      "मैं",
+      "लोगों",
+      "की",
+      "नज़रों",
+      "का",
+      "सामना",
+      "कैसे",
+      "करूँ",
+      "फिर?"
+     ],
+     "en_tokens": [
+      "Toh",
+      "main",
+      "logon",
+      "ki",
+      "nazron",
+      "ka",
+      "saamna",
+      "kaise",
+      "karoon",
+      "phir?"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "thinking",
+     "emo2": "happy",
+     "pose": "down",
+     "prop": null
+    },
+    {
+     "hi": "सिर्फ एक सच समझो... तुम्हारी कीमत किसी के ओपिनियन से नहीं!",
+     "en": "Sirf ek sach samjho... tumhari keemat kisi ke opinion se nahi!",
+     "hi_tokens": [
+      "सिर्फ",
+      "एक",
+      "सच",
+      "समझो...",
+      "तुम्हारी",
+      "कीमत",
+      "किसी",
+      "के",
+      "ओपिनियन",
+      "से",
+      "नहीं!"
+     ],
+     "en_tokens": [
+      "Sirf",
+      "ek",
+      "sach",
+      "samjho...",
+      "tumhari",
+      "keemat",
+      "kisi",
+      "ke",
+      "opinion",
+      "se",
+      "nahi!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "surprised",
+     "pose": "heart",
+     "prop": null,
+     "icon": "shield"
+    },
+    {
+     "hi": "सुनने में अच्छा है, पर दिल को यक़ीन कैसे दिलाऊँ?",
+     "en": "Sunne mein achha hai, par dil ko yaqeen kaise dilaun?",
+     "hi_tokens": [
+      "सुनने",
+      "में",
+      "अच्छा",
+      "है,",
+      "पर",
+      "दिल",
+      "को",
+      "यक़ीन",
+      "कैसे",
+      "दिलाऊँ?"
+     ],
+     "en_tokens": [
+      "Sunne",
+      "mein",
+      "achha",
+      "hai,",
+      "par",
+      "dil",
+      "ko",
+      "yaqeen",
+      "kaise",
+      "dilaun?"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "sad",
+     "emo2": "neutral",
+     "pose": "think",
+     "prop": null
+    },
+    {
+     "hi": "उसके लिए सात दिन का एक छोटा फॉर्मूला अपनाना होगा।",
+     "en": "Uske liye saat din ka ek chhota formula apnana hoga.",
+     "hi_tokens": [
+      "उसके",
+      "लिए",
+      "सात",
+      "दिन",
+      "का",
+      "एक",
+      "छोटा",
+      "फॉर्मूला",
+      "अपनाना",
+      "होगा।"
+     ],
+     "en_tokens": [
+      "Uske",
+      "liye",
+      "saat",
+      "din",
+      "ka",
+      "ek",
+      "chhota",
+      "formula",
+      "apnana",
+      "hoga."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "room",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "surprised",
+     "pose": "point",
+     "prop": null,
+     "badge": "Saat Din"
+    },
+    {
+     "hi": "वो फॉर्मूला क्या है? जानने के लिए कल मिलते हैं पार्ट तीन में!",
+     "en": "Woh formula kya hai? Jaanne ke liye kal milte hain part teen mein!",
+     "hi_tokens": [
+      "वो",
+      "फॉर्मूला",
+      "क्या",
+      "है?",
+      "जानने",
+      "के",
+      "लिए",
+      "कल",
+      "मिलते",
+      "हैं",
+      "पार्ट",
+      "तीन",
+      "में!"
+     ],
+     "en_tokens": [
+      "Woh",
+      "formula",
+      "kya",
+      "hai?",
+      "Jaanne",
+      "ke",
+      "liye",
+      "kal",
+      "milte",
+      "hain",
+      "part",
+      "teen",
+      "mein!"
+     ],
+     "story": true,
+     "kind": "cta",
+     "bg": "abstract",
+     "mood": "night",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "point",
+     "prop": "book",
+     "badge": "Aakhri Part Kal",
+     "price": "₹99",
+     "product_title": "The Why Trap"
+    }
+   ],
+   "intro": "",
+   "topic": {
+    "pillar": "overthinking",
+    "topic": "Log kya kahenge ka darr kaise kam karein"
+   },
+   "product_key": "why_trap"
+  },
+  {
+   "title": "Log Kya Kahenge? Overthinking Rokne Ka Tareeka (Part 3)",
+   "cover_hook": "Logon ke darr se ruk gayi?",
+   "tags": [
+    "overthinking",
+    "selfcare",
+    "mindset",
+    "healing"
+   ],
+   "series": "Sana Ka Darr",
+   "part": 3,
+   "total_parts": 3,
+   "mood": "day",
+   "characters": {
+    "sana": {
+     "kind": "woman",
+     "skin": "light",
+     "top": "sky",
+     "bottom": "navy",
+     "hair": "brown",
+     "accent": "blue"
+    },
+    "uzma": {
+     "kind": "hijab",
+     "skin": "wheat",
+     "top": "black",
+     "bottom": "navy",
+     "hair": "black",
+     "accent": "maroon"
+    }
+   },
+   "hud": [],
+   "scenes": [
+    {
+     "hi": "सना अब ओवरथिंकिंग को अलविदा कहने के लिए पूरी तरह तैयार है।",
+     "en": "Sana ab overthinking ko alvida kehne ke liye poori tarah taiyar hai.",
+     "hi_tokens": [
+      "सना",
+      "अब",
+      "ओवरथिंकिंग",
+      "को",
+      "अलविदा",
+      "कहने",
+      "के",
+      "लिए",
+      "पूरी",
+      "तरह",
+      "तैयार",
+      "है।"
+     ],
+     "en_tokens": [
+      "Sana",
+      "ab",
+      "overthinking",
+      "ko",
+      "alvida",
+      "kehne",
+      "ke",
+      "liye",
+      "poori",
+      "tarah",
+      "taiyar",
+      "hai."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "neutral",
+     "pose": "wave",
+     "prop": null,
+     "badge": "Aakhri Hissa"
+    },
+    {
+     "hi": "उज़्मा, बताओ ना... वो सात दिन वाला तरीका क्या है?",
+     "en": "Uzma, batao na... woh saat din wala tareeka kya hai?",
+     "hi_tokens": [
+      "उज़्मा,",
+      "बताओ",
+      "ना...",
+      "वो",
+      "सात",
+      "दिन",
+      "वाला",
+      "तरीका",
+      "क्या",
+      "है?"
+     ],
+     "en_tokens": [
+      "Uzma,",
+      "batao",
+      "na...",
+      "woh",
+      "saat",
+      "din",
+      "wala",
+      "tareeka",
+      "kya",
+      "hai?"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "thinking",
+     "emo2": "happy",
+     "pose": "think",
+     "prop": null,
+     "icon": "calendar"
+    },
+    {
+     "hi": "पहला कदम: जब भी 'क्यों' आए, उसे डायरी में लिख डालो।",
+     "en": "Pehla kadam: jab bhi 'kyon' aaye, use diary mein likh daalo.",
+     "hi_tokens": [
+      "पहला",
+      "कदम:",
+      "जब",
+      "भी",
+      "'क्यों'",
+      "आए,",
+      "उसे",
+      "डायरी",
+      "में",
+      "लिख",
+      "डालो।"
+     ],
+     "en_tokens": [
+      "Pehla",
+      "kadam:",
+      "jab",
+      "bhi",
+      "'kyon'",
+      "aaye,",
+      "use",
+      "diary",
+      "mein",
+      "likh",
+      "daalo."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "neutral",
+     "emo2": "surprised",
+     "pose": "point",
+     "prop": null,
+     "chips": [
+      "Dimaag khali karo",
+      "Likhna shuru karo"
+     ]
+    },
+    {
+     "hi": "लिखने से क्या दिमाग का भारीपन वाकई कम हो जाता है?",
+     "en": "Likhne se kya dimaag ka bhaaripan waqai kam ho jaata hai?",
+     "hi_tokens": [
+      "लिखने",
+      "से",
+      "क्या",
+      "दिमाग",
+      "का",
+      "भारीपन",
+      "वाकई",
+      "कम",
+      "हो",
+      "जाता",
+      "है?"
+     ],
+     "en_tokens": [
+      "Likhne",
+      "se",
+      "kya",
+      "dimaag",
+      "ka",
+      "bhaaripan",
+      "waqai",
+      "kam",
+      "ho",
+      "jaata",
+      "hai?"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "surprised",
+     "emo2": "happy",
+     "pose": "shrug",
+     "prop": null
+    },
+    {
+     "hi": "हाँ, विचार कागज़ पर आते ही उनका डर खत्म होने लगता है।",
+     "en": "Haan, vichaar kaagaz par aate hi unka darr khatam hone lagta hai.",
+     "hi_tokens": [
+      "हाँ,",
+      "विचार",
+      "कागज़",
+      "पर",
+      "आते",
+      "ही",
+      "उनका",
+      "डर",
+      "खत्म",
+      "होने",
+      "लगता",
+      "है।"
+     ],
+     "en_tokens": [
+      "Haan,",
+      "vichaar",
+      "kaagaz",
+      "par",
+      "aate",
+      "hi",
+      "unka",
+      "darr",
+      "khatam",
+      "hone",
+      "lagta",
+      "hai."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "thinking",
+     "pose": "heart",
+     "prop": null,
+     "icon": "pencil"
+    },
+    {
+     "hi": "और दूसरा कदम? अगर शादी में कोई ताना मारे तो?",
+     "en": "Aur doosra kadam? Agar shaadi mein koi taana maare toh?",
+     "hi_tokens": [
+      "और",
+      "दूसरा",
+      "कदम?",
+      "अगर",
+      "शादी",
+      "में",
+      "कोई",
+      "ताना",
+      "मारे",
+      "तो?"
+     ],
+     "en_tokens": [
+      "Aur",
+      "doosra",
+      "kadam?",
+      "Agar",
+      "shaadi",
+      "mein",
+      "koi",
+      "taana",
+      "maare",
+      "toh?"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "worried",
+     "emo2": "neutral",
+     "pose": "stress",
+     "prop": null
+    },
+    {
+     "hi": "सिर्फ मुस्कुराओ और कहो, 'सब ठीक है'... कोई सफाई मत दो!",
+     "en": "Sirf muskurao aur kaho, 'sab theek hai'... koi safai mat do!",
+     "hi_tokens": [
+      "सिर्फ",
+      "मुस्कुराओ",
+      "और",
+      "कहो,",
+      "'सब",
+      "ठीक",
+      "है'...",
+      "कोई",
+      "सफाई",
+      "मत",
+      "दो!"
+     ],
+     "en_tokens": [
+      "Sirf",
+      "muskurao",
+      "aur",
+      "kaho,",
+      "'sab",
+      "theek",
+      "hai'...",
+      "koi",
+      "safai",
+      "mat",
+      "do!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "surprised",
+     "pose": "point",
+     "prop": null,
+     "icon": "face_happy"
+    },
+    {
+     "hi": "अरे वाह, मुझे किसी को अपनी कहानी साबित नहीं करनी!",
+     "en": "Arrey wah, mujhe kisi ko apni kahani saabit nahi karni!",
+     "hi_tokens": [
+      "अरे",
+      "वाह,",
+      "मुझे",
+      "किसी",
+      "को",
+      "अपनी",
+      "कहानी",
+      "साबित",
+      "नहीं",
+      "करनी!"
+     ],
+     "en_tokens": [
+      "Arrey",
+      "wah,",
+      "mujhe",
+      "kisi",
+      "ko",
+      "apni",
+      "kahani",
+      "saabit",
+      "nahi",
+      "karni!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "hands_up",
+     "prop": null
+    },
+    {
+     "hi": "बिल्कुल! अपनी शांति चुनना कोई स्वार्थ नहीं, आत्मसम्मान है।",
+     "en": "Bilkul! Apni shanti chunna koi swarth nahi, aatmasamman hai.",
+     "hi_tokens": [
+      "बिल्कुल!",
+      "अपनी",
+      "शांति",
+      "चुनना",
+      "कोई",
+      "स्वार्थ",
+      "नहीं,",
+      "आत्मसम्मान",
+      "है।"
+     ],
+     "en_tokens": [
+      "Bilkul!",
+      "Apni",
+      "shanti",
+      "chunna",
+      "koi",
+      "swarth",
+      "nahi,",
+      "aatmasamman",
+      "hai."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "heart",
+     "prop": null,
+     "icon": "sparkle"
+    },
+    {
+     "hi": "उज़्मा, आज पहली बार दिल बहुत हल्का महसूस कर रहा है।",
+     "en": "Uzma, aaj pehli baar dil bahut halka mehsoos kar raha hai.",
+     "hi_tokens": [
+      "उज़्मा,",
+      "आज",
+      "पहली",
+      "बार",
+      "दिल",
+      "बहुत",
+      "हल्का",
+      "महसूस",
+      "कर",
+      "रहा",
+      "है।"
+     ],
+     "en_tokens": [
+      "Uzma,",
+      "aaj",
+      "pehli",
+      "baar",
+      "dil",
+      "bahut",
+      "halka",
+      "mehsoos",
+      "kar",
+      "raha",
+      "hai."
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "close",
+     "who": "sana",
+     "others": [
+      "uzma"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "heart",
+     "prop": null
+    },
+    {
+     "hi": "चलो अब तैयार हो जाओ, हम दोनों शादी में चलेंगे!",
+     "en": "Chalo ab taiyar ho jaao, hum dono shaadi mein chalenge!",
+     "hi_tokens": [
+      "चलो",
+      "अब",
+      "तैयार",
+      "हो",
+      "जाओ,",
+      "हम",
+      "दोनों",
+      "शादी",
+      "में",
+      "चलेंगे!"
+     ],
+     "en_tokens": [
+      "Chalo",
+      "ab",
+      "taiyar",
+      "ho",
+      "jaao,",
+      "hum",
+      "dono",
+      "shaadi",
+      "mein",
+      "chalenge!"
+     ],
+     "story": true,
+     "kind": "char",
+     "bg": "balcony",
+     "mood": "day",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "wave",
+     "prop": null
+    },
+    {
+     "hi": "ऐसी ही सात दिन की गाइड 'द व्हाई ट्रैप' स्टोर पर है, लिंक नीचे है!",
+     "en": "Aisi hi saat din ki guide 'The Why Trap' store par hai, link neeche hai!",
+     "hi_tokens": [
+      "ऐसी",
+      "ही",
+      "सात",
+      "दिन",
+      "की",
+      "गाइड",
+      "'द",
+      "व्हाई",
+      "ट्रैप'",
+      "स्टोर",
+      "पर",
+      "है,",
+      "लिंक",
+      "नीचे",
+      "है!"
+     ],
+     "en_tokens": [
+      "Aisi",
+      "hi",
+      "saat",
+      "din",
+      "ki",
+      "guide",
+      "'The",
+      "Why",
+      "Trap'",
+      "store",
+      "par",
+      "hai,",
+      "link",
+      "neeche",
+      "hai!"
+     ],
+     "story": true,
+     "kind": "cta",
+     "bg": "abstract",
+     "mood": "night",
+     "shot": "mid",
+     "who": "uzma",
+     "others": [
+      "sana"
+     ],
+     "emo": "happy",
+     "emo2": "happy",
+     "pose": "book",
+     "prop": "book",
+     "badge": "The Why Trap",
+     "price": "₹99",
+     "product_title": "The Why Trap"
+    }
+   ],
+   "intro": "",
+   "topic": {
+    "pillar": "overthinking",
+    "topic": "Log kya kahenge ka darr kaise kam karein"
+   },
+   "product_key": "why_trap"
+  }
+ ]
 }
