@@ -1,5 +1,5 @@
 {
- "palette_i": 98,
+ "palette_i": 99,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -40,7 +40,8 @@
    "Ghar baithe digital product bechne ki shuruaat kaise karein",
    "Subscriptions aur chhupe kharche kaise pakdein",
    "Brain dump kya hota hai aur dimaag halka kaise hota hai",
-   "Ebook ki sahi price kaise tay karein"
+   "Ebook ki sahi price kaise tay karein",
+   "Jab zindagi plan ke mutabik na chale to kya karein"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -73,14 +74,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-16 03:39",
-   "format": "short",
-   "topic": "Apni boundaries kaise banayein",
-   "pillar": "selfcare",
-   "title": "Apni Boundaries Kaise Set Karein? #Shorts",
-   "video_id": "h3ql3f9xXVo"
-  },
   {
    "date": "2026-11-16 16:04",
    "format": "long",
@@ -552,6 +545,14 @@
    "pillar": "overthinking",
    "title": "Log Kya Kahenge? Overthinking Rokne Ka Tareeka (Part 2) #Shorts",
    "video_id": "TpQG0Mf4u-I"
+  },
+  {
+   "date": "2026-12-19 13:15",
+   "format": "long",
+   "topic": "Jab zindagi plan ke mutabik na chale to kya karein",
+   "pillar": "story",
+   "title": "Jab Sab Plans Ek Baar Mein Fail Ho Jayein... Tab Kya Karein?",
+   "video_id": "6qzC5xobjHU"
   }
  ],
  "story_n": 15,
