@@ -1,5 +1,5 @@
 {
- "palette_i": 101,
+ "palette_i": 102,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -72,18 +72,11 @@
    "Ghar ka weekly planner kaise banayein",
    "Log kya kahenge ka darr kaise kam karein",
    "Log kya kahenge ka darr kaise kam karein",
-   "Log kya kahenge ka darr kaise kam karein"
+   "Log kya kahenge ka darr kaise kam karein",
+   "Thake hue hone par khud ko kaise sambhalein"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-17 03:23",
-   "format": "short",
-   "topic": "Decision lene mein dar kyun lagta hai",
-   "pillar": "overthinking",
-   "title": "Decision lene mein itna dar kyun lagta hai? #Shorts",
-   "video_id": "MwHgZLFfwzM"
-  },
   {
    "date": "2026-11-17 14:19",
    "format": "long",
@@ -555,8 +548,16 @@
    "pillar": "journaling",
    "title": "Har Waqt Mood Kharab Rehta Hai? Bas 5 Minute...",
    "video_id": "ZAWgeX5x-3Q"
+  },
+  {
+   "date": "2026-12-21 03:02",
+   "format": "short",
+   "topic": "Thake hue hone par khud ko kaise sambhalein",
+   "pillar": "selfcare",
+   "title": "Thak Kar Toot Rahi Ho? Yeh 3 Baatein Suno! #Shorts",
+   "video_id": "Q3tjURcyVNI"
   }
  ],
- "story_n": 15,
+ "story_n": 16,
  "series_queue": []
 }
