@@ -1,5 +1,5 @@
 {
- "palette_i": 104,
+ "palette_i": 105,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -43,7 +43,8 @@
    "Ebook ki sahi price kaise tay karein",
    "Jab zindagi plan ke mutabik na chale to kya karein",
    "Gratitude journal se mood kaise badalta hai",
-   "Bachpan ki yaadein yaad karke sukoon kyun milta hai"
+   "Bachpan ki yaadein yaad karke sukoon kyun milta hai",
+   "Baar baar haar ke baad bhi aage kaise badhein"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -79,14 +80,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-18 03:39",
-   "format": "short",
-   "topic": "Subscriptions aur chhupe kharche kaise pakdein",
-   "pillar": "money",
-   "title": "Chhupe kharche kaise pakdein #Shorts",
-   "video_id": "RXwhzk12va0"
-  },
   {
    "date": "2026-11-18 14:10",
    "format": "long",
@@ -558,6 +551,14 @@
    "pillar": "money",
    "title": "Credit Card use karne ka sahi tareeqa kya hai? #Shorts",
    "video_id": "95uyYgLe7ZM"
+  },
+  {
+   "date": "2026-12-22 13:23",
+   "format": "long",
+   "topic": "Baar baar haar ke baad bhi aage kaise badhein",
+   "pillar": "story",
+   "title": "Baar Baar Haar Ke Baad Bhi Aage Kaise Badhein?",
+   "video_id": "oEIRDFvzyPM"
   }
  ],
  "story_n": 17,
