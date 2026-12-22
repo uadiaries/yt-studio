@@ -1,5 +1,5 @@
 {
- "palette_i": 103,
+ "palette_i": 104,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -74,18 +74,11 @@
    "Log kya kahenge ka darr kaise kam karein",
    "Log kya kahenge ka darr kaise kam karein",
    "Log kya kahenge ka darr kaise kam karein",
-   "Thake hue hone par khud ko kaise sambhalein"
+   "Thake hue hone par khud ko kaise sambhalein",
+   "Credit card ko samajhdari se kaise use karein"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-17 16:31",
-   "format": "short",
-   "topic": "Madad maangna kamzori nahi hai",
-   "pillar": "mental_load",
-   "title": "Madad Maangne Ka Sahi Tarika | Mental Load Kam Karo #Shorts",
-   "video_id": "lMj113ofLgk"
-  },
   {
    "date": "2026-11-18 03:39",
    "format": "short",
@@ -557,8 +550,16 @@
    "pillar": "nostalgia",
    "title": "Bachpan ki yaadein yaad karke achanak rona kyun aa jata hai?",
    "video_id": "Ius-HtAzvyc"
+  },
+  {
+   "date": "2026-12-22 03:07",
+   "format": "short",
+   "topic": "Credit card ko samajhdari se kaise use karein",
+   "pillar": "money",
+   "title": "Credit Card use karne ka sahi tareeqa kya hai? #Shorts",
+   "video_id": "95uyYgLe7ZM"
   }
  ],
- "story_n": 16,
+ "story_n": 17,
  "series_queue": []
 }
