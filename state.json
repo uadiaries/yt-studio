@@ -1,5 +1,5 @@
 {
- "palette_i": 107,
+ "palette_i": 108,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -44,7 +44,8 @@
    "Jab zindagi plan ke mutabik na chale to kya karein",
    "Gratitude journal se mood kaise badalta hai",
    "Bachpan ki yaadein yaad karke sukoon kyun milta hai",
-   "Baar baar haar ke baad bhi aage kaise badhein"
+   "Baar baar haar ke baad bhi aage kaise badhein",
+   "Raat ko 5 minute ki journaling jo neend behtar kare"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -82,14 +83,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-19 03:31",
-   "format": "short",
-   "topic": "Chhoti baaton ka stress kaise handle karein",
-   "pillar": "overthinking",
-   "title": "Chhoti baaton ka stress kaise kam karein #Shorts",
-   "video_id": "xwDRiK4GsK4"
-  },
   {
    "date": "2026-11-19 14:22",
    "format": "long",
@@ -561,6 +554,14 @@
    "pillar": "overthinking",
    "title": "Purani Baatein Yaad Karke Dukhi Hona Kaise Rokein? (Part 2) #Shorts",
    "video_id": "MiP-7nIriKM"
+  },
+  {
+   "date": "2026-12-24 13:20",
+   "format": "long",
+   "topic": "Raat ko 5 minute ki journaling jo neend behtar kare",
+   "pillar": "journaling",
+   "title": "Raat ko neend kyun nahi aati? Bas 5 min ki ye aadat try karo...",
+   "video_id": "gH_9U6gbYho"
   }
  ],
  "story_n": 18,
