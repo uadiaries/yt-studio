@@ -1,5 +1,5 @@
 {
- "palette_i": 109,
+ "palette_i": 110,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -45,7 +45,8 @@
    "Gratitude journal se mood kaise badalta hai",
    "Bachpan ki yaadein yaad karke sukoon kyun milta hai",
    "Baar baar haar ke baad bhi aage kaise badhein",
-   "Raat ko 5 minute ki journaling jo neend behtar kare"
+   "Raat ko 5 minute ki journaling jo neend behtar kare",
+   "Himmat tootne par khud ko kaise sambhalein"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -84,14 +85,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-19 16:38",
-   "format": "short",
-   "topic": "Khud se pyaar karna kaise shuru karein",
-   "pillar": "selfcare",
-   "title": "Khud Se Pyaar Karna Kaise Shuru Karein? Simple Tip #Shorts",
-   "video_id": "XgTxNXE2rZU"
-  },
   {
    "date": "2026-11-20 03:24",
    "format": "short",
@@ -563,6 +556,14 @@
    "pillar": "overthinking",
    "title": "Purani Baatein Yaad Karke Dukhi Hona Kaise Rokein? (Part 3) #Shorts",
    "video_id": "qOzOl5isTQE"
+  },
+  {
+   "date": "2026-12-25 13:17",
+   "format": "long",
+   "topic": "Himmat tootne par khud ko kaise sambhalein",
+   "pillar": "story",
+   "title": "Jab Sab Kuch Bikharne Lage To Kya Karein? Ek Sachchi Baat",
+   "video_id": "xJinXHghNLA"
   }
  ],
  "story_n": 18,
