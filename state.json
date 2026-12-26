@@ -1,5 +1,5 @@
 {
- "palette_i": 110,
+ "palette_i": 111,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -81,18 +81,11 @@
    "Credit card ko samajhdari se kaise use karein",
    "Purani baatein yaad karke dukhi hona kaise rokein",
    "Purani baatein yaad karke dukhi hona kaise rokein",
-   "Purani baatein yaad karke dukhi hona kaise rokein"
+   "Purani baatein yaad karke dukhi hona kaise rokein",
+   "Na bolna seekhne ke aasan tareeke"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-20 03:24",
-   "format": "short",
-   "topic": "Pehli salary aane par sabse pehle kya karein",
-   "pillar": "money",
-   "title": "Pehli Salary Aate Hi Sabse Pehle Kya Karein? #Shorts",
-   "video_id": "pOc2-zHtOUg"
-  },
   {
    "date": "2026-11-20 14:15",
    "format": "long",
@@ -564,8 +557,16 @@
    "pillar": "story",
    "title": "Jab Sab Kuch Bikharne Lage To Kya Karein? Ek Sachchi Baat",
    "video_id": "xJinXHghNLA"
+  },
+  {
+   "date": "2026-12-26 02:58",
+   "format": "short",
+   "topic": "Na bolna seekhne ke aasan tareeke",
+   "pillar": "selfcare",
+   "title": "Na Bolna Seekho Bina Kisi Guilt Ke! #Shorts",
+   "video_id": "A86AEsnSi3o"
   }
  ],
- "story_n": 18,
+ "story_n": 19,
  "series_queue": []
 }
