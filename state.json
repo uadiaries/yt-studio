@@ -1,5 +1,5 @@
 {
- "palette_i": 112,
+ "palette_i": 113,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -83,18 +83,11 @@
    "Purani baatein yaad karke dukhi hona kaise rokein",
    "Purani baatein yaad karke dukhi hona kaise rokein",
    "Purani baatein yaad karke dukhi hona kaise rokein",
-   "Na bolna seekhne ke aasan tareeke"
+   "Na bolna seekhne ke aasan tareeke",
+   "Mehmaan aur tyohaar ke stress ko kaise handle karein"
   ]
  },
  "log": [
-  {
-   "date": "2026-11-20 16:27",
-   "format": "short",
-   "topic": "Ghar ka mental load kya hota hai",
-   "pillar": "mental_load",
-   "title": "Ghar Ka Mental Load Kaise Kam Karein? #Shorts",
-   "video_id": "bAUFy-sSR0Q"
-  },
   {
    "date": "2026-11-21 03:27",
    "format": "short",
@@ -566,8 +559,16 @@
    "pillar": "nostalgia",
    "title": "Adults ke liye coloring achanak itni zaroori kyun ban gayi?",
    "video_id": "hr5sJp221rI"
+  },
+  {
+   "date": "2026-12-27 03:00",
+   "format": "short",
+   "topic": "Mehmaan aur tyohaar ke stress ko kaise handle karein",
+   "pillar": "mental_load",
+   "title": "Mehmaan Aur Tyohaar Ka Stress Kaise Kam Karein? #Shorts",
+   "video_id": "OE4XbYg6g8o"
   }
  ],
- "story_n": 19,
+ "story_n": 20,
  "series_queue": []
 }
