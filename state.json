@@ -1,5 +1,5 @@
 {
- "palette_i": 113,
+ "palette_i": 114,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -47,7 +47,8 @@
    "Baar baar haar ke baad bhi aage kaise badhein",
    "Raat ko 5 minute ki journaling jo neend behtar kare",
    "Himmat tootne par khud ko kaise sambhalein",
-   "Coloring karne se stress kam kaise hota hai"
+   "Coloring karne se stress kam kaise hota hai",
+   "Balcony mein sabziyan ugane ki shuruaat kaise karein"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -88,14 +89,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-21 03:27",
-   "format": "short",
-   "topic": "Roz ki 10 minute ki self-care routine",
-   "pillar": "selfcare",
-   "title": "Roz Ki 10 Minute Ki Self-Care Routine #Shorts",
-   "video_id": "RZ3VTdo6DUo"
-  },
   {
    "date": "2026-11-29 16:19",
    "format": "short",
@@ -567,6 +560,14 @@
    "pillar": "mental_load",
    "title": "Mehmaan Aur Tyohaar Ka Stress Kaise Kam Karein? #Shorts",
    "video_id": "OE4XbYg6g8o"
+  },
+  {
+   "date": "2026-12-27 13:13",
+   "format": "long",
+   "topic": "Balcony mein sabziyan ugane ki shuruaat kaise karein",
+   "pillar": "gardening",
+   "title": "Chhoti Balcony Mein Taaza Sabziyan Ugana Mumkin Hai?",
+   "video_id": "roZY8gnDokM"
   }
  ],
  "story_n": 20,
