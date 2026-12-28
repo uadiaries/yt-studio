@@ -1,5 +1,5 @@
 {
- "palette_i": 115,
+ "palette_i": 116,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -48,7 +48,8 @@
    "Raat ko 5 minute ki journaling jo neend behtar kare",
    "Himmat tootne par khud ko kaise sambhalein",
    "Coloring karne se stress kam kaise hota hai",
-   "Balcony mein sabziyan ugane ki shuruaat kaise karein"
+   "Balcony mein sabziyan ugane ki shuruaat kaise karein",
+   "Apne sapne chhodne ka mann ho to ye sunlo"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -90,14 +91,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-30 03:42",
-   "format": "short",
-   "topic": "50/30/20 budget rule simple tareeke se",
-   "pillar": "money",
-   "title": "Pehli Salary Khatam? Try Karo 50/30/20 Rule! #Shorts",
-   "video_id": null
-  },
   {
    "date": "2026-11-30 04:26",
    "format": "short",
@@ -569,6 +562,14 @@
    "pillar": "overthinking",
    "title": "Breakup Ke Baad Khud Se Ye Mat Bolo! 💔 (Part 1) #Shorts",
    "video_id": "T0xDsUw2ufs"
+  },
+  {
+   "date": "2026-12-28 13:33",
+   "format": "long",
+   "topic": "Apne sapne chhodne ka mann ho to ye sunlo",
+   "pillar": "story",
+   "title": "Jab Sab Kuch Chhodne Ka Mann Kare... Tab Kya Karein?",
+   "video_id": "j7oH6xYkbrM"
   }
  ],
  "story_n": 21,
