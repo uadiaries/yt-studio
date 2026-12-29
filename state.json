@@ -1,5 +1,5 @@
 {
- "palette_i": 117,
+ "palette_i": 118,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -49,7 +49,8 @@
    "Himmat tootne par khud ko kaise sambhalein",
    "Coloring karne se stress kam kaise hota hai",
    "Balcony mein sabziyan ugane ki shuruaat kaise karein",
-   "Apne sapne chhodne ka mann ho to ye sunlo"
+   "Apne sapne chhodne ka mann ho to ye sunlo",
+   "Bachpan ki wo cheezein jo hum aaj bhi miss karte hain"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -92,14 +93,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-30 09:52",
-   "format": "short",
-   "topic": "Overthinking kyun hoti hai aur kaise rokein",
-   "pillar": "overthinking",
-   "title": "Breakup Ke Baad Overthinking Kyun Hoti Hai? Kaise Rokein? (Part 2) #Shorts",
-   "video_id": "RwQQm3sgOdE"
-  },
   {
    "date": "2026-11-30 14:06",
    "format": "long",
@@ -571,6 +564,14 @@
    "pillar": "overthinking",
    "title": "Breakup Ke Baad Khud Se Ye Mat Bolo! 💔 (Part 2) #Shorts",
    "video_id": "QIeKB-yBn1c"
+  },
+  {
+   "date": "2026-12-29 13:50",
+   "format": "long",
+   "topic": "Bachpan ki wo cheezein jo hum aaj bhi miss karte hain",
+   "pillar": "nostalgia",
+   "title": "Bachpan jaisa sukoon ab kyun nahi milta? Sach jaan lo...",
+   "video_id": "lW0f8AqMvIU"
   }
  ],
  "story_n": 21,
