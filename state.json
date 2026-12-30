@@ -1,5 +1,5 @@
 {
- "palette_i": 119,
+ "palette_i": 120,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -50,7 +50,8 @@
    "Coloring karne se stress kam kaise hota hai",
    "Balcony mein sabziyan ugane ki shuruaat kaise karein",
    "Apne sapne chhodne ka mann ho to ye sunlo",
-   "Bachpan ki wo cheezein jo hum aaj bhi miss karte hain"
+   "Bachpan ki wo cheezein jo hum aaj bhi miss karte hain",
+   "Chhote pots mein kaun si sabziyan aasani se ugti hain"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -94,14 +95,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-30 15:23",
-   "format": "long",
-   "topic": "Apni boundaries kaise banayein",
-   "pillar": "selfcare",
-   "title": "Na kehna kyun mushkil lagta hai?",
-   "video_id": "9_hyXRlf_b0"
-  },
   {
    "date": "2026-12-01 04:18",
    "format": "short",
@@ -573,6 +566,14 @@
    "pillar": "overthinking",
    "title": "Breakup Ke Baad Khud Se Ye Mat Bolo! 💔 (Part 3) #Shorts",
    "video_id": "IqeYI-c5Vd8"
+  },
+  {
+   "date": "2026-12-30 23:38",
+   "format": "long",
+   "topic": "Chhote pots mein kaun si sabziyan aasani se ugti hain",
+   "pillar": "gardening",
+   "title": "Chhote Pots Mein Kaun Si Sabzi Ugegi? Balcony Ka Ye Sach!",
+   "video_id": "37FLDzEPPdw"
   }
  ],
  "story_n": 21,
