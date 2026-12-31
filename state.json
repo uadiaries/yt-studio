@@ -1,5 +1,5 @@
 {
- "palette_i": 120,
+ "palette_i": 121,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -91,18 +91,11 @@
    "Mehmaan aur tyohaar ke stress ko kaise handle karein",
    "Apne aap se baat karne ka sahi tareeka",
    "Apne aap se baat karne ka sahi tareeka",
-   "Apne aap se baat karne ka sahi tareeka"
+   "Apne aap se baat karne ka sahi tareeka",
+   "Apni boundaries kaise banayein"
   ]
  },
  "log": [
-  {
-   "date": "2026-12-01 04:18",
-   "format": "short",
-   "topic": "Overthinking kyun hoti hai aur kaise rokein",
-   "pillar": "overthinking",
-   "title": "Breakup Ke Baad Overthinking Kyun Hoti Hai? Kaise Rokein? (Part 3) #Shorts",
-   "video_id": "UhYfHBS0788"
-  },
   {
    "date": "2026-12-01 05:34",
    "format": "short",
@@ -574,8 +567,16 @@
    "pillar": "gardening",
    "title": "Chhote Pots Mein Kaun Si Sabzi Ugegi? Balcony Ka Ye Sach!",
    "video_id": "37FLDzEPPdw"
+  },
+  {
+   "date": "2026-12-31 09:28",
+   "format": "short",
+   "topic": "Apni boundaries kaise banayein",
+   "pillar": "selfcare",
+   "title": "Har Baat Pe 'Haan' Kehna Band Karo! #Shorts",
+   "video_id": "WJ-EXYStRhg"
   }
  ],
- "story_n": 21,
+ "story_n": 22,
  "series_queue": []
 }
