@@ -1,5 +1,5 @@
 {
- "palette_i": 122,
+ "palette_i": 123,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -93,18 +93,11 @@
    "Apne aap se baat karne ka sahi tareeka",
    "Apne aap se baat karne ka sahi tareeka",
    "Apne aap se baat karne ka sahi tareeka",
-   "Apni boundaries kaise banayein"
+   "Apni boundaries kaise banayein",
+   "Chhoti SIP se saving ki shuruaat kaise karein"
   ]
  },
  "log": [
-  {
-   "date": "2026-12-01 14:32",
-   "format": "long",
-   "topic": "AI se apna pehla ebook banane ke simple steps",
-   "pillar": "ebook",
-   "title": "Apna Pehla Ebook Kaise Banayein? Bina Writing Skill Ke...",
-   "video_id": "NmLn--gxxe8"
-  },
   {
    "date": "2026-12-02 04:31",
    "format": "short",
@@ -576,8 +569,16 @@
    "pillar": "fitness",
    "title": "January Ka Wait Chhodo: Winter Arc Kya Hai Aur Kaise Shuru Karein?",
    "video_id": "cnhvK9207sE"
+  },
+  {
+   "date": "2027-01-01 09:45",
+   "format": "short",
+   "topic": "Chhoti SIP se saving ki shuruaat kaise karein",
+   "pillar": "money",
+   "title": "Chhoti SIP Se Saving Kaise Shuru Karein? #Shorts",
+   "video_id": "VJuihY7rqtU"
   }
  ],
- "story_n": 22,
+ "story_n": 23,
  "series_queue": []
 }
