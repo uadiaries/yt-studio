@@ -1,5 +1,5 @@
 {
- "palette_i": 123,
+ "palette_i": 124,
  "used": {
   "long": [
    "Roz ki 10 minute ki self-care routine",
@@ -52,7 +52,8 @@
    "Apne sapne chhodne ka mann ho to ye sunlo",
    "Bachpan ki wo cheezein jo hum aaj bhi miss karte hain",
    "Chhote pots mein kaun si sabziyan aasani se ugti hain",
-   "Winter arc kya hota hai aur 90 din mein kya badalta hai"
+   "Winter arc kya hota hai aur 90 din mein kya badalta hai",
+   "Screen se break lene ke 5 relaxing tareeke"
   ],
   "short": [
    "Pehli salary aane par sabse pehle kya karein",
@@ -98,14 +99,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-12-02 04:31",
-   "format": "short",
-   "topic": "Ghar ke kaam ka bojh barabar kaise baantein",
-   "pillar": "mental_load",
-   "title": "Ghar ke kaam ka bojh barabar kaise baantein? #Shorts",
-   "video_id": "D1xu08tqnrY"
-  },
   {
    "date": "2026-12-02 14:30",
    "format": "long",
@@ -577,6 +570,14 @@
    "pillar": "money",
    "title": "Chhoti SIP Se Saving Kaise Shuru Karein? #Shorts",
    "video_id": "VJuihY7rqtU"
+  },
+  {
+   "date": "2027-01-01 20:06",
+   "format": "long",
+   "topic": "Screen se break lene ke 5 relaxing tareeke",
+   "pillar": "nostalgia",
+   "title": "Phone band karke bhi dimag bechain kyun rehta hai?",
+   "video_id": "6MQEfL0GJTg"
   }
  ],
  "story_n": 23,
